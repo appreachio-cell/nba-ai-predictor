@@ -1,6 +1,6 @@
 {
   "date": "2026-11-27",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401909326",
@@ -56,8 +56,8 @@
         "NY: Andre Drummond Out - Not Specified"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "MIA 108\u2013105 NY",
       "tot_result": null
     },
     {
@@ -116,8 +116,8 @@
         "MIL: Kasparas Jakucionis Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "MIL 98\u2013113 DET",
       "tot_result": null
     },
     {
@@ -178,8 +178,8 @@
         "PHI: Ariel Hukporti Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "PHI 111\u201387 IND",
       "tot_result": null
     },
     {
@@ -237,8 +237,8 @@
         "BKN: Nolan Traore Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "BKN 100\u2013124 TOR",
       "tot_result": null
     },
     {
@@ -297,8 +297,8 @@
         "ATL: Henri Veesaar Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "ATL 87\u201386 BOS",
       "tot_result": null
     },
     {
@@ -360,8 +360,8 @@
         "MEM: Jerami Grant Out - Not Specified"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "MEM 114\u2013109 MIN",
       "tot_result": null
     },
     {
@@ -420,8 +420,8 @@
         "DAL: Tarik Biberovic Out - Inflammation"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "DAL 113\u2013109 PHX",
       "tot_result": null
     },
     {
@@ -478,8 +478,8 @@
         "SA: Jayden Quaintance Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "LAL 96\u201399 SA",
       "tot_result": null
     },
     {
@@ -537,8 +537,8 @@
         "UTAH: Jaren Jackson Jr. Out - Not Specified"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "DEN 120\u2013107 UTAH",
       "tot_result": null
     },
     {
@@ -597,8 +597,8 @@
         "NO: Dejounte Murray Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "NO 105\u2013104 LAC",
       "tot_result": null
     },
     {
@@ -660,8 +660,8 @@
         "GS: Jimmy Butler III Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "GS 94\u2013116 POR",
       "tot_result": null
     }
   ]

@@ -1,0 +1,315 @@
+{
+  "date": "2026-11-28",
+  "graded": false,
+  "games": [
+    {
+      "espn_id": "401910046",
+      "homeAbbr": "WSH",
+      "awayAbbr": "ORL",
+      "homeTeam": "Washington Wizards",
+      "awayTeam": "Orlando Magic",
+      "homeRec": {
+        "wins": 7,
+        "losses": 12,
+        "pct": 0.3684210526315789,
+        "summary": "7-12"
+      },
+      "awayRec": {
+        "wins": 7,
+        "losses": 10,
+        "pct": 0.4117647058823529,
+        "summary": "7-10"
+      },
+      "startTime": "6:00 PM ET",
+      "pred": {
+        "h_prob": 0.5012783364581558,
+        "a_prob": 0.4987216635418442,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 110,
+        "a_proj": 110,
+        "total_line": 219.5,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 1,
+        "pick": "home",
+        "pick_team": "Washington Wizards",
+        "my_prob": 0.5012783364581558,
+        "confidence": 50,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "WSH: Anthony Davis Out",
+        "WSH: Tristan Vukcevic Out - Pinched Nerve",
+        "WSH: Reece Beekman Out",
+        "WSH: Justin Champagnie Out - Not Specified",
+        "WSH: Jamir Watkins Out - Surgery",
+        "ORL: Anthony Black Out",
+        "ORL: Kevin Porter Jr. Out",
+        "ORL: Jonathan Isaac Out - Not Specified",
+        "ORL: Izaiyah Nelson Out - Surgery",
+        "ORL: Noah Penda Out - Strain"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910047",
+      "homeAbbr": "CHA",
+      "awayAbbr": "BKN",
+      "homeTeam": "Charlotte Hornets",
+      "awayTeam": "Brooklyn Nets",
+      "homeRec": {
+        "wins": 4,
+        "losses": 13,
+        "pct": 0.23529411764705882,
+        "summary": "4-13"
+      },
+      "awayRec": {
+        "wins": 4,
+        "losses": 14,
+        "pct": 0.2222222222222222,
+        "summary": "4-14"
+      },
+      "startTime": "7:00 PM ET",
+      "pred": {
+        "h_prob": 0.5581807442409923,
+        "a_prob": 0.4418192557590077,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 107,
+        "a_proj": 104,
+        "total_line": 211.5,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 2,
+        "pick": "home",
+        "pick_team": "Charlotte Hornets",
+        "my_prob": 0.5581807442409923,
+        "confidence": 56,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "CHA: Michael Ajayi Day-To-Day",
+        "CHA: Dennis Schroder Out - Strain",
+        "CHA: Kon Knueppel Out - Strain",
+        "BKN: Moritz Wagner Out - Soreness",
+        "BKN: Nolan Traore Out - Strain"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910048",
+      "homeAbbr": "CHI",
+      "awayAbbr": "IND",
+      "homeTeam": "Chicago Bulls",
+      "awayTeam": "Indiana Pacers",
+      "homeRec": {
+        "wins": 6,
+        "losses": 12,
+        "pct": 0.3333333333333333,
+        "summary": "6-12"
+      },
+      "awayRec": {
+        "wins": 6,
+        "losses": 13,
+        "pct": 0.3157894736842105,
+        "summary": "6-13"
+      },
+      "startTime": "9:00 PM ET",
+      "pred": {
+        "h_prob": 0.5453501722158438,
+        "a_prob": 0.4546498277841562,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 117,
+        "a_proj": 114,
+        "total_line": 231.5,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 3,
+        "pick": "home",
+        "pick_team": "Chicago Bulls",
+        "my_prob": 0.5453501722158438,
+        "confidence": 55,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "CHI: Josh Giddey Day-To-Day - Soreness",
+        "CHI: Norman Powell Out - Strain",
+        "CHI: Noa Essengue Day-To-Day",
+        "CHI: Jalen Smith Day-To-Day",
+        "CHI: Caleb Wilson Out",
+        "IND: Quenton Jackson Out",
+        "IND: T.J. McConnell Out",
+        "IND: Tyrese Haliburton Out - Strain",
+        "IND: Ben Sheppard Out"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910049",
+      "homeAbbr": "MIL",
+      "awayAbbr": "OKC",
+      "homeTeam": "Milwaukee Bucks",
+      "awayTeam": "Oklahoma City Thunder",
+      "homeRec": {
+        "wins": 2,
+        "losses": 18,
+        "pct": 0.1,
+        "summary": "2-18"
+      },
+      "awayRec": {
+        "wins": 10,
+        "losses": 9,
+        "pct": 0.5263157894736842,
+        "summary": "10-9"
+      },
+      "startTime": "9:00 PM ET",
+      "pred": {
+        "h_prob": 0.21652421652421655,
+        "a_prob": 0.7834757834757835,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 105,
+        "a_proj": 118,
+        "total_line": 222.5,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 4,
+        "pick": "away",
+        "pick_team": "Oklahoma City Thunder",
+        "my_prob": 0.7834757834757835,
+        "confidence": 78,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "MIL: Kasparas Jakucionis Out",
+        "MIL: Jaime Jaquez Jr. Out",
+        "MIL: Tyler Herro Out - Soreness",
+        "MIL: Kyle Kuzma Out - Soreness",
+        "OKC: Nikola Topic Out - Strain",
+        "OKC: Aday Mara Out - Bruise",
+        "OKC: Jaylin Williams Out - Spasms",
+        "OKC: Jalen Williams Out - Fracture",
+        "OKC: Thomas Sorber Out"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910050",
+      "homeAbbr": "HOU",
+      "awayAbbr": "PHI",
+      "homeTeam": "Houston Rockets",
+      "awayTeam": "Philadelphia 76ers",
+      "homeRec": {
+        "wins": 14,
+        "losses": 5,
+        "pct": 0.7368421052631579,
+        "summary": "14-5"
+      },
+      "awayRec": {
+        "wins": 16,
+        "losses": 4,
+        "pct": 0.8,
+        "summary": "16-4"
+      },
+      "startTime": "9:30 PM ET",
+      "pred": {
+        "h_prob": 0.49440580586634414,
+        "a_prob": 0.5055941941336559,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 110,
+        "a_proj": 110,
+        "total_line": 219.5,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 5,
+        "pick": "away",
+        "pick_team": "Philadelphia 76ers",
+        "my_prob": 0.5055941941336559,
+        "confidence": 51,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "HOU: Steven Adams Out",
+        "PHI: Dean Wade Out",
+        "PHI: Kentavious Caldwell-Pope Day-To-Day - Sprain",
+        "PHI: Dominick Barlow Out",
+        "PHI: Joel Embiid Out - Plantar Fasciitis",
+        "PHI: LeBron James Out"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    }
+  ]
+}
