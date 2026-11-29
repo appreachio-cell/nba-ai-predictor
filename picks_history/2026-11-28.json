@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401910046",
@@ -62,8 +62,8 @@
         "ORL: Noah Penda Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "ORL 116\u201391 WSH",
       "tot_result": null
     },
     {
@@ -121,8 +121,8 @@
         "BKN: Nolan Traore Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "BKN 118\u2013116 CHA",
       "tot_result": null
     },
     {
@@ -184,8 +184,8 @@
         "IND: Ben Sheppard Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "IND 107\u2013108 CHI",
       "tot_result": null
     },
     {
@@ -247,8 +247,8 @@
         "OKC: Thomas Sorber Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "OKC 111\u2013119 MIL",
       "tot_result": null
     },
     {
@@ -307,8 +307,8 @@
         "PHI: LeBron James Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "PHI 93\u2013131 HOU",
       "tot_result": null
     }
   ]
