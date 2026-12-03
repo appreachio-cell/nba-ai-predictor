@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401910076",
@@ -143,8 +143,8 @@
         "MEM: GG Jackson Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "MEM 89\u201397 DET",
       "tot_result": null
     },
     {
@@ -283,8 +283,8 @@
         "DEN: Spencer Jones Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "DEN 103\u2013119 PHI",
       "tot_result": null
     },
     {
@@ -420,8 +420,8 @@
         "CHA: Kon Knueppel Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "CHA 99\u2013105 BOS",
       "tot_result": null
     },
     {
@@ -564,8 +564,8 @@
         "ORL: Noah Penda Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "ORL 104\u201396 DAL",
       "tot_result": null
     },
     {
@@ -705,8 +705,8 @@
         "NY: Andre Drummond Out - Not Specified"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "NY 103\u2013114 MIL",
       "tot_result": null
     },
     {
@@ -846,8 +846,8 @@
         "LAL: Matisse Thybulle Day-To-Day - Spasms"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "LAL 129\u2013123 NO",
       "tot_result": null
     },
     {
@@ -988,8 +988,8 @@
         "BKN: Nolan Traore Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "BKN 119\u2013111 OKC",
       "tot_result": null
     },
     {
@@ -1131,8 +1131,8 @@
         "IND: Ben Sheppard Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "IND 127\u2013119 ATL",
       "tot_result": null
     },
     {
@@ -1272,8 +1272,8 @@
         "TOR: RJ Barrett Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "TOR 109\u2013120 SA",
       "tot_result": null
     },
     {
@@ -1410,8 +1410,8 @@
         "SAC: Ben Simmons Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "SAC 101\u2013116 PHX",
       "tot_result": null
     },
     {
@@ -1471,8 +1471,8 @@
         "MIN: Anthony Edwards Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "MIN 124\u2013122 LAC",
       "tot_result": null
     }
   ]
