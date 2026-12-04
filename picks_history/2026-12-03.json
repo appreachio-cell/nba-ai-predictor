@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401910086",
@@ -137,8 +137,8 @@
         "WSH: Jamir Watkins Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "WSH 121\u2013125 MIA",
       "tot_result": null
     },
     {
@@ -279,8 +279,8 @@
         "CLE: Evan Mobley Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "CLE 116\u2013104 CHI",
       "tot_result": null
     },
     {
@@ -423,8 +423,8 @@
         "UTAH: Jaren Jackson Jr. Out - Not Specified"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "UTAH 109\u2013118 POR",
       "tot_result": null
     }
   ]
