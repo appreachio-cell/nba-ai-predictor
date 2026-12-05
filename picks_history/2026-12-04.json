@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401909450",
@@ -140,8 +140,8 @@
         "PHI: Ariel Hukporti Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "PHI 98\u2013107 ATL",
       "tot_result": null
     },
     {
@@ -282,8 +282,8 @@
         "SA: Jayden Quaintance Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "SA 129\u2013122 DAL",
       "tot_result": null
     }
   ]

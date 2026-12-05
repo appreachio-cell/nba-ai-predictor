@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-05",
+  "graded": false,
+  "games": [
+    {
+      "espn_id": "401909452",
+      "homeAbbr": "DET",
+      "awayAbbr": "BOS",
+      "homeTeam": "Detroit Pistons",
+      "awayTeam": "Boston Celtics",
+      "homeRec": {
+        "wins": 14,
+        "losses": 7,
+        "pct": 0.6666666666666666,
+        "summary": "14-7"
+      },
+      "awayRec": {
+        "wins": 14,
+        "losses": 8,
+        "pct": 0.6363636363636364,
+        "summary": "14-8"
+      },
+      "startTime": "8:30 PM ET",
+      "pred": {
+        "h_prob": 0.347,
+        "a_prob": 0.653,
+        "h_odds": 180,
+        "a_odds": -205,
+        "h_ev": -2.8,
+        "a_ev": -2.8,
+        "h_proj": 99,
+        "a_proj": 106,
+        "total_line": 205.5,
+        "over_odds": -105,
+        "under_odds": -112,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 1,
+        "pick": "away",
+        "pick_team": "Boston Celtics",
+        "my_prob": 0.653,
+        "confidence": 65,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "Ausar Thompson",
+          "stat": "Assists",
+          "line": 5.5,
+          "OVER": 116,
+          "UNDER": -128,
+          "dir": "OVER",
+          "odds": 116,
+          "ev": -2.4
+        },
+        {
+          "player": "Jayson Tatum",
+          "stat": "Rebounds",
+          "line": 7.5,
+          "OVER": -122,
+          "UNDER": 110,
+          "dir": "OVER",
+          "odds": -122,
+          "ev": -2.5
+        },
+        {
+          "player": "Daniss Jenkins",
+          "stat": "Rebounds",
+          "line": 3.5,
+          "OVER": -122,
+          "UNDER": 108,
+          "dir": "OVER",
+          "odds": -122,
+          "ev": -2.9
+        },
+        {
+          "player": "Paul Reed Jr",
+          "stat": "Points",
+          "line": 9.5,
+          "OVER": -106,
+          "UNDER": -107,
+          "dir": "OVER",
+          "odds": -106,
+          "ev": -3.1
+        },
+        {
+          "player": "Paul Reed Jr",
+          "stat": "Assists",
+          "line": 1.5,
+          "OVER": -111,
+          "UNDER": -104,
+          "dir": "OVER",
+          "odds": -111,
+          "ev": -3.5
+        },
+        {
+          "player": "Payton Pritchard",
+          "stat": "Assists",
+          "line": 3.5,
+          "OVER": -122,
+          "UNDER": 104,
+          "dir": "OVER",
+          "odds": -122,
+          "ev": -3.8
+        },
+        {
+          "player": "Duncan Robinson",
+          "stat": "Points",
+          "line": 12.5,
+          "OVER": -106,
+          "UNDER": -112,
+          "dir": "OVER",
+          "odds": -106,
+          "ev": -4.1
+        },
+        {
+          "player": "John Collins",
+          "stat": "Points",
+          "line": 10.5,
+          "OVER": 100,
+          "UNDER": -120,
+          "dir": "OVER",
+          "odds": 100,
+          "ev": -4.3
+        }
+      ],
+      "injuries": [
+        "DET: Cade Cunningham Out",
+        "DET: Jalen Duren Out - Sprain",
+        "DET: Taurean Prince Out - Surgery"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401909453",
+      "homeAbbr": "POR",
+      "awayAbbr": "MEM",
+      "homeTeam": "Portland Trail Blazers",
+      "awayTeam": "Memphis Grizzlies",
+      "homeRec": {
+        "wins": 15,
+        "losses": 7,
+        "pct": 0.6818181818181818,
+        "summary": "15-7"
+      },
+      "awayRec": {
+        "wins": 15,
+        "losses": 8,
+        "pct": 0.6521739130434783,
+        "summary": "15-8"
+      },
+      "startTime": "11:00 PM ET",
+      "pred": {
+        "h_prob": 0.6011,
+        "a_prob": 0.3989,
+        "h_odds": -165,
+        "a_odds": 142,
+        "h_ev": -3.5,
+        "a_ev": -3.5,
+        "h_proj": 114,
+        "a_proj": 110,
+        "total_line": 223.5,
+        "over_odds": -108,
+        "under_odds": -110,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 2,
+        "pick": "home",
+        "pick_team": "Portland Trail Blazers",
+        "my_prob": 0.6011,
+        "confidence": 60,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "Isaiah Stewart",
+          "stat": "Rebounds",
+          "line": 4.5,
+          "OVER": 120,
+          "UNDER": -134,
+          "dir": "OVER",
+          "odds": 120,
+          "ev": -2.6
+        },
+        {
+          "player": "Jaylen Wells",
+          "stat": "Rebounds",
+          "line": 3.5,
+          "OVER": 146,
+          "UNDER": -163,
+          "dir": "OVER",
+          "odds": 146,
+          "ev": -2.6
+        },
+        {
+          "player": "Cam Spencer",
+          "stat": "Points",
+          "line": 12.5,
+          "OVER": -104,
+          "UNDER": -108,
+          "dir": "OVER",
+          "odds": -104,
+          "ev": -2.8
+        },
+        {
+          "player": "Cedric Coward",
+          "stat": "Assists",
+          "line": 3.5,
+          "OVER": 102,
+          "UNDER": -115,
+          "dir": "OVER",
+          "odds": 102,
+          "ev": -2.9
+        },
+        {
+          "player": "Zach Edey",
+          "stat": "Points",
+          "line": 8.5,
+          "OVER": -116,
+          "UNDER": -102,
+          "dir": "OVER",
+          "odds": -116,
+          "ev": -4.0
+        },
+        {
+          "player": "Cedric Coward",
+          "stat": "Rebounds",
+          "line": 7.5,
+          "OVER": 108,
+          "UNDER": -129,
+          "dir": "OVER",
+          "odds": 108,
+          "ev": -4.2
+        },
+        {
+          "player": "Zach Edey",
+          "stat": "Rebounds",
+          "line": 6.5,
+          "OVER": -125,
+          "UNDER": 105,
+          "dir": "OVER",
+          "odds": -125,
+          "ev": -4.2
+        },
+        {
+          "player": "Donovan Clingan",
+          "stat": "Rebounds",
+          "line": 12.5,
+          "OVER": 102,
+          "UNDER": -123,
+          "dir": "OVER",
+          "odds": 102,
+          "ev": -4.5
+        }
+      ],
+      "injuries": [
+        "POR: Jrue Holiday Out - Soreness",
+        "POR: Yang Hansen Out - Sprain",
+        "POR: Damian Lillard Out - Soreness",
+        "POR: Vit Krejci Out",
+        "POR: Shaedon Sharpe Out - Surgery",
+        "MEM: Scotty Pippen Jr. Out - Soreness",
+        "MEM: Cameron Boozer Out - Sprain",
+        "MEM: Jerami Grant Out - Not Specified",
+        "MEM: GG Jackson Out - Surgery",
+        "MEM: Richie Saunders Out - Surgery"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    }
+  ]
+}
