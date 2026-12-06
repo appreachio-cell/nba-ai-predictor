@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401909452",
@@ -136,8 +136,8 @@
         "DET: Taurean Prince Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "BOS 117\u2013103 DET",
       "tot_result": null
     },
     {
@@ -281,8 +281,8 @@
         "MEM: Richie Saunders Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "MEM 102\u201388 POR",
       "tot_result": null
     }
   ]
