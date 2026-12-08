@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-08",
+  "graded": false,
+  "games": [
+    {
+      "espn_id": "401937079",
+      "homeAbbr": "ATL",
+      "awayAbbr": "BOS",
+      "homeTeam": "Atlanta Hawks",
+      "awayTeam": "Boston Celtics",
+      "homeRec": {
+        "wins": 14,
+        "losses": 8,
+        "pct": 0.6363636363636364,
+        "summary": "14-8"
+      },
+      "awayRec": {
+        "wins": 15,
+        "losses": 8,
+        "pct": 0.6521739130434783,
+        "summary": "15-8"
+      },
+      "startTime": "8:00 PM ET",
+      "pred": {
+        "h_prob": 0.3555,
+        "a_prob": 0.6445,
+        "h_odds": 172,
+        "a_odds": -200,
+        "h_ev": -3.3,
+        "a_ev": -3.3,
+        "h_proj": 105,
+        "a_proj": 112,
+        "total_line": 216.5,
+        "over_odds": -108,
+        "under_odds": -110,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 1,
+        "pick": "away",
+        "pick_team": "Boston Celtics",
+        "my_prob": 0.6445,
+        "confidence": 64,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "Corey Kispert",
+          "stat": "Points",
+          "line": 8.5,
+          "OVER": -106,
+          "UNDER": 100,
+          "dir": "OVER",
+          "odds": -106,
+          "ev": -1.4
+        },
+        {
+          "player": "Dyson Daniels",
+          "stat": "Points",
+          "line": 9.5,
+          "OVER": -110,
+          "UNDER": 102,
+          "dir": "OVER",
+          "odds": -110,
+          "ev": -1.9
+        },
+        {
+          "player": "Nickeil Alexander-Walker",
+          "stat": "Assists",
+          "line": 2.5,
+          "OVER": 119,
+          "UNDER": -132,
+          "dir": "OVER",
+          "odds": 119,
+          "ev": -2.5
+        },
+        {
+          "player": "Dyson Daniels",
+          "stat": "Assists",
+          "line": 5.5,
+          "OVER": -134,
+          "UNDER": 118,
+          "dir": "OVER",
+          "odds": -134,
+          "ev": -3.0
+        },
+        {
+          "player": "Payton Pritchard",
+          "stat": "Assists",
+          "line": 4.5,
+          "OVER": 100,
+          "UNDER": -114,
+          "dir": "OVER",
+          "odds": 100,
+          "ev": -3.2
+        },
+        {
+          "player": "Derrick White",
+          "stat": "Rebounds",
+          "line": 3.5,
+          "OVER": -104,
+          "UNDER": -110,
+          "dir": "OVER",
+          "odds": -104,
+          "ev": -3.3
+        },
+        {
+          "player": "Jayson Tatum",
+          "stat": "Assists",
+          "line": 6.5,
+          "OVER": -137,
+          "UNDER": 118,
+          "dir": "OVER",
+          "odds": -137,
+          "ev": -3.5
+        },
+        {
+          "player": "Derrick White",
+          "stat": "Assists",
+          "line": 4.5,
+          "OVER": -104,
+          "UNDER": -112,
+          "dir": "OVER",
+          "odds": -104,
+          "ev": -3.7
+        }
+      ],
+      "injuries": [
+        "ATL: Luguentz Dort Out - Sprain",
+        "ATL: Asa Newell Out",
+        "ATL: CJ McCollum Out - Strain",
+        "ATL: Mouhamed Gueye Out - Fracture",
+        "ATL: Henri Veesaar Out"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401937080",
+      "homeAbbr": "MEM",
+      "awayAbbr": "SA",
+      "homeTeam": "Memphis Grizzlies",
+      "awayTeam": "San Antonio Spurs",
+      "homeRec": {
+        "wins": 16,
+        "losses": 8,
+        "pct": 0.6666666666666666,
+        "summary": "16-8"
+      },
+      "awayRec": {
+        "wins": 19,
+        "losses": 5,
+        "pct": 0.7916666666666666,
+        "summary": "19-5"
+      },
+      "startTime": "10:30 PM ET",
+      "pred": {
+        "h_prob": 0.2513,
+        "a_prob": 0.7487,
+        "h_odds": 283,
+        "a_odds": -350,
+        "h_ev": -3.8,
+        "a_ev": -3.7,
+        "h_proj": 104,
+        "a_proj": 116,
+        "total_line": 219.5,
+        "over_odds": -115,
+        "under_odds": -105,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 2,
+        "pick": "away",
+        "pick_team": "San Antonio Spurs",
+        "my_prob": 0.7487,
+        "confidence": 75,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "De'Aaron Fox",
+          "stat": "Points",
+          "line": 13.5,
+          "OVER": -105,
+          "UNDER": -102,
+          "dir": "OVER",
+          "odds": -105,
+          "ev": -1.7
+        },
+        {
+          "player": "Ty Jerome",
+          "stat": "Assists",
+          "line": 4.5,
+          "OVER": 138,
+          "UNDER": -152,
+          "dir": "OVER",
+          "odds": 138,
+          "ev": -2.3
+        },
+        {
+          "player": "Zach Edey",
+          "stat": "Points",
+          "line": 7.5,
+          "OVER": -118,
+          "UNDER": 104,
+          "dir": "OVER",
+          "odds": -118,
+          "ev": -3.1
+        },
+        {
+          "player": "Stephon Castle",
+          "stat": "Rebounds",
+          "line": 5.5,
+          "OVER": 119,
+          "UNDER": -136,
+          "dir": "OVER",
+          "odds": 119,
+          "ev": -3.2
+        },
+        {
+          "player": "Jaylen Wells",
+          "stat": "Points",
+          "line": 10.5,
+          "OVER": 104,
+          "UNDER": -122,
+          "dir": "OVER",
+          "odds": 104,
+          "ev": -3.8
+        },
+        {
+          "player": "Devin Vassell",
+          "stat": "Assists",
+          "line": 2.5,
+          "OVER": -111,
+          "UNDER": -106,
+          "dir": "OVER",
+          "odds": -111,
+          "ev": -3.9
+        },
+        {
+          "player": "De'Aaron Fox",
+          "stat": "Rebounds",
+          "line": 3.5,
+          "OVER": -137,
+          "UNDER": 116,
+          "dir": "OVER",
+          "odds": -137,
+          "ev": -3.9
+        },
+        {
+          "player": "Victor Wembanyama",
+          "stat": "Assists",
+          "line": 3.5,
+          "OVER": 132,
+          "UNDER": -157,
+          "dir": "OVER",
+          "odds": 132,
+          "ev": -4.0
+        }
+      ],
+      "injuries": [
+        "MEM: Cedric Coward Day-To-Day - Soreness",
+        "MEM: Jerami Grant Out - Strain",
+        "MEM: Scotty Pippen Jr. Out - Soreness",
+        "MEM: Ty Jerome Day-To-Day",
+        "MEM: Cameron Boozer Out - Sprain",
+        "SA: Tobias Harris Out - Strain",
+        "SA: Jayden Quaintance Out - Surgery"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    }
+  ]
+}

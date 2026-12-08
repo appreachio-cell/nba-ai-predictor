@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401937096",
@@ -135,8 +135,8 @@
         "PHX: Mark Williams Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "PHX 110\u2013121 HOU",
       "tot_result": null
     },
     {
@@ -275,8 +275,8 @@
         "MIL: Myles Turner Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "MIL 109\u2013136 UTAH",
       "tot_result": null
     },
     {
@@ -418,8 +418,8 @@
         "ORL: Paolo Banchero Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "ORL 118\u2013105 CLE",
       "tot_result": null
     },
     {
@@ -561,8 +561,8 @@
         "WSH: Jamir Watkins Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "WSH 115\u2013112 NY",
       "tot_result": null
     },
     {
@@ -623,8 +623,8 @@
         "LAC: Jordan Miller Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "LAC 104\u2013105 MIN",
       "tot_result": null
     },
     {
@@ -763,8 +763,8 @@
         "OKC: Chet Holmgren Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "LAL 117\u2013113 OKC",
       "tot_result": null
     },
     {
@@ -901,8 +901,8 @@
         "SAC: Ben Simmons Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "SAC 102\u2013115 DEN",
       "tot_result": null
     }
   ]
