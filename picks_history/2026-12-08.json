@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401937079",
@@ -138,8 +138,8 @@
         "ATL: Henri Veesaar Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "BOS 111\u201397 ATL",
       "tot_result": null
     },
     {
@@ -280,8 +280,8 @@
         "SA: Jayden Quaintance Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "SA 109\u201391 MEM",
       "tot_result": null
     }
   ]
