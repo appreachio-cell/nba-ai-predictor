@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401937107",
@@ -137,8 +137,8 @@
         "NY: Dalton Knecht Day-To-Day"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "NY 114\u2013103 CHA",
       "tot_result": null
     },
     {
@@ -278,8 +278,8 @@
         "CHI: Caleb Wilson Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "CHI 106\u2013101 ORL",
       "tot_result": null
     },
     {
@@ -420,8 +420,8 @@
         "IND: Ben Sheppard Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "IND 105\u2013106 WSH",
       "tot_result": null
     },
     {
@@ -564,8 +564,8 @@
         "DET: Taurean Prince Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "DET 110\u201393 PHI",
       "tot_result": null
     },
     {
@@ -704,8 +704,8 @@
         "NO: Julian Reese Day-To-Day"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "NO 116\u2013121 BKN",
       "tot_result": null
     },
     {
@@ -846,8 +846,8 @@
         "CLE: Nae'Qwan Tomlin Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "CLE 89\u2013139 MIA",
       "tot_result": null
     },
     {
@@ -985,8 +985,8 @@
         "TOR: Trayce Jackson-Davis Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "TOR 130\u2013119 MIL",
       "tot_result": null
     },
     {
@@ -1130,8 +1130,8 @@
         "POR: Shaedon Sharpe Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "POR 95\u2013129 DAL",
       "tot_result": null
     },
     {
@@ -1271,8 +1271,8 @@
         "OKC: Chet Holmgren Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "OKC 123\u2013104 PHX",
       "tot_result": null
     },
     {
@@ -1411,8 +1411,8 @@
         "DEN: Spencer Jones Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "DEN 117\u2013142 GS",
       "tot_result": null
     },
     {
@@ -1552,8 +1552,8 @@
         "UTAH: Josh Green Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "UTAH 120\u2013119 LAL",
       "tot_result": null
     },
     {
@@ -1694,8 +1694,8 @@
         "MIN: Donte DiVincenzo Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "MIN 106\u2013109 SAC",
       "tot_result": null
     },
     {
@@ -1751,8 +1751,8 @@
         "LAC: Jordan Miller Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "HOU 127\u2013113 LAC",
       "tot_result": null
     }
   ]

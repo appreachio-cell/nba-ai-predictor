@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-11",
+  "graded": false,
+  "games": [
+    {
+      "espn_id": "401909456",
+      "homeAbbr": "BOS",
+      "awayAbbr": "SA",
+      "homeTeam": "Boston Celtics",
+      "awayTeam": "San Antonio Spurs",
+      "homeRec": {
+        "wins": 0,
+        "losses": 0,
+        "pct": 0.5,
+        "summary": "?"
+      },
+      "awayRec": {
+        "wins": 0,
+        "losses": 0,
+        "pct": 0.5,
+        "summary": "?"
+      },
+      "startTime": "9:00 PM ET",
+      "pred": {
+        "h_prob": 0.4514,
+        "a_prob": 0.5486,
+        "h_odds": 115,
+        "a_odds": -130,
+        "h_ev": -2.9,
+        "a_ev": -2.9,
+        "h_proj": 105,
+        "a_proj": 106,
+        "total_line": 211.5,
+        "over_odds": -110,
+        "under_odds": -110,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 1,
+        "pick": "away",
+        "pick_team": "San Antonio Spurs",
+        "my_prob": 0.5486,
+        "confidence": 55,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "Devin Vassell",
+          "stat": "Assists",
+          "line": 2.5,
+          "OVER": 124,
+          "UNDER": -126,
+          "dir": "OVER",
+          "odds": 124,
+          "ev": -0.4
+        },
+        {
+          "player": "Stephon Castle",
+          "stat": "Rebounds",
+          "line": 5.5,
+          "OVER": 102,
+          "UNDER": -115,
+          "dir": "OVER",
+          "odds": 102,
+          "ev": -2.9
+        },
+        {
+          "player": "Stephon Castle",
+          "stat": "Assists",
+          "line": 6.5,
+          "OVER": 100,
+          "UNDER": -115,
+          "dir": "OVER",
+          "odds": 100,
+          "ev": -3.4
+        },
+        {
+          "player": "Neemias Queta",
+          "stat": "Rebounds",
+          "line": 6.5,
+          "OVER": -125,
+          "UNDER": 108,
+          "dir": "OVER",
+          "odds": -125,
+          "ev": -3.5
+        },
+        {
+          "player": "Payton Pritchard",
+          "stat": "Rebounds",
+          "line": 3.5,
+          "OVER": 146,
+          "UNDER": -172,
+          "dir": "OVER",
+          "odds": 146,
+          "ev": -3.7
+        },
+        {
+          "player": "Derrick White",
+          "stat": "Assists",
+          "line": 4.5,
+          "OVER": 104,
+          "UNDER": -123,
+          "dir": "OVER",
+          "odds": 104,
+          "ev": -4.0
+        },
+        {
+          "player": "Neemias Queta",
+          "stat": "Points",
+          "line": 9.5,
+          "OVER": -104,
+          "UNDER": -114,
+          "dir": "OVER",
+          "odds": -104,
+          "ev": -4.1
+        },
+        {
+          "player": "Paul George",
+          "stat": "Points",
+          "line": 16.5,
+          "OVER": -119,
+          "UNDER": 100,
+          "dir": "OVER",
+          "odds": -119,
+          "ev": -4.2
+        }
+      ],
+      "injuries": [
+        "SA: Luke Kornet Out",
+        "SA: Tobias Harris Out - Strain",
+        "SA: Dylan Harper Day-To-Day",
+        "SA: Victor Wembanyama Day-To-Day",
+        "SA: Keldon Johnson Out - Strain"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    }
+  ]
+}
