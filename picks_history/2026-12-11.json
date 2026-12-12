@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401909456",
@@ -138,8 +138,8 @@
         "SA: Keldon Johnson Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "SA 84\u201394 BOS",
       "tot_result": null
     }
   ]
