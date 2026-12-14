@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401910098",
@@ -138,8 +138,8 @@
         "BOS: Neemias Queta Day-To-Day"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "BOS 115\u2013105 BKN",
       "tot_result": null
     },
     {
@@ -280,8 +280,8 @@
         "TOR: Trayce Jackson-Davis Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "TOR 110\u2013116 OKC",
       "tot_result": null
     },
     {
@@ -423,8 +423,8 @@
         "DET: Taurean Prince Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "DET 108\u2013122 IND",
       "tot_result": null
     },
     {
@@ -561,8 +561,8 @@
         "CHI: Caleb Wilson Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "HOU 107\u2013115 CHI",
       "tot_result": null
     },
     {
@@ -623,8 +623,8 @@
         "LAC: Jordan Miller Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "LAC 106\u2013111 SA",
       "tot_result": null
     },
     {
@@ -762,8 +762,8 @@
         "NO: Bennedict Mathurin Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "NO 122\u2013110 SAC",
       "tot_result": null
     }
   ]
