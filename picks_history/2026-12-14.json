@@ -1,0 +1,1317 @@
+{
+  "date": "2026-12-14",
+  "graded": false,
+  "games": [
+    {
+      "espn_id": "401910104",
+      "homeAbbr": "CHA",
+      "awayAbbr": "TOR",
+      "homeTeam": "Charlotte Hornets",
+      "awayTeam": "Toronto Raptors",
+      "homeRec": {
+        "wins": 6,
+        "losses": 17,
+        "pct": 0.2608695652173913,
+        "summary": "6-17"
+      },
+      "awayRec": {
+        "wins": 10,
+        "losses": 14,
+        "pct": 0.4166666666666667,
+        "summary": "10-14"
+      },
+      "startTime": "8:00 PM ET",
+      "pred": {
+        "h_prob": 0.4777,
+        "a_prob": 0.5223,
+        "h_odds": 102,
+        "a_odds": -118,
+        "h_ev": -3.5,
+        "a_ev": -3.5,
+        "h_proj": 105,
+        "a_proj": 106,
+        "total_line": 210.5,
+        "over_odds": -106,
+        "under_odds": -110,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 1,
+        "pick": "away",
+        "pick_team": "Toronto Raptors",
+        "my_prob": 0.5223,
+        "confidence": 52,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "CHA: Kon Knueppel Out - Strain",
+        "TOR: Collin Murray-Boyles Out - Bruise",
+        "TOR: Trayce Jackson-Davis Out - Sprain"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910105",
+      "homeAbbr": "DET",
+      "awayAbbr": "BKN",
+      "homeTeam": "Detroit Pistons",
+      "awayTeam": "Brooklyn Nets",
+      "homeRec": {
+        "wins": 15,
+        "losses": 9,
+        "pct": 0.625,
+        "summary": "15-9"
+      },
+      "awayRec": {
+        "wins": 8,
+        "losses": 16,
+        "pct": 0.3333333333333333,
+        "summary": "8-16"
+      },
+      "startTime": "8:00 PM ET",
+      "pred": {
+        "h_prob": 0.7339,
+        "a_prob": 0.2661,
+        "h_odds": -320,
+        "a_odds": 262,
+        "h_ev": -3.7,
+        "a_ev": -3.7,
+        "h_proj": 112,
+        "a_proj": 100,
+        "total_line": 212.5,
+        "over_odds": -110,
+        "under_odds": -108,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 2,
+        "pick": "home",
+        "pick_team": "Detroit Pistons",
+        "my_prob": 0.7339,
+        "confidence": 73,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "DET: Paul Reed Out - Sprain",
+        "DET: Javonte Green Out - Strain",
+        "DET: Jalen Duren Out - Sprain",
+        "DET: Cade Cunningham Out",
+        "DET: Taurean Prince Out - Surgery",
+        "BKN: Grant Nelson Out - Sprain",
+        "BKN: Moritz Wagner Out - Soreness",
+        "BKN: Nolan Traore Out - Strain"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910106",
+      "homeAbbr": "ORL",
+      "awayAbbr": "PHI",
+      "homeTeam": "Orlando Magic",
+      "awayTeam": "Philadelphia 76ers",
+      "homeRec": {
+        "wins": 12,
+        "losses": 11,
+        "pct": 0.5217391304347826,
+        "summary": "12-11"
+      },
+      "awayRec": {
+        "wins": 18,
+        "losses": 8,
+        "pct": 0.6923076923076923,
+        "summary": "18-8"
+      },
+      "startTime": "8:00 PM ET",
+      "pred": {
+        "h_prob": 0.4395,
+        "a_prob": 0.5605,
+        "h_odds": 122,
+        "a_odds": -135,
+        "h_ev": -2.4,
+        "a_ev": -2.4,
+        "h_proj": 104,
+        "a_proj": 106,
+        "total_line": 210.5,
+        "over_odds": -110,
+        "under_odds": -108,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 3,
+        "pick": "away",
+        "pick_team": "Philadelphia 76ers",
+        "my_prob": 0.5605,
+        "confidence": 56,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "Tyrese Maxey",
+          "stat": "Assists",
+          "line": 4.5,
+          "OVER": -114,
+          "UNDER": 106,
+          "dir": "OVER",
+          "odds": -114,
+          "ev": -1.8
+        },
+        {
+          "player": "Goga Bitadze",
+          "stat": "Rebounds",
+          "line": 8.5,
+          "OVER": 105,
+          "UNDER": -118,
+          "dir": "OVER",
+          "odds": 105,
+          "ev": -2.8
+        },
+        {
+          "player": "Dominick Barlow",
+          "stat": "Points",
+          "line": 7.5,
+          "OVER": -102,
+          "UNDER": -111,
+          "dir": "OVER",
+          "odds": -102,
+          "ev": -3.0
+        },
+        {
+          "player": "Tristan da Silva",
+          "stat": "Rebounds",
+          "line": 3.5,
+          "OVER": -146,
+          "UNDER": 128,
+          "dir": "OVER",
+          "odds": -146,
+          "ev": -3.1
+        },
+        {
+          "player": "Anfernee Simons",
+          "stat": "Points",
+          "line": 9.5,
+          "OVER": -102,
+          "UNDER": -113,
+          "dir": "OVER",
+          "odds": -102,
+          "ev": -3.4
+        },
+        {
+          "player": "VJ Edgecombe",
+          "stat": "Points",
+          "line": 12.5,
+          "OVER": -107,
+          "UNDER": -108,
+          "dir": "OVER",
+          "odds": -107,
+          "ev": -3.5
+        },
+        {
+          "player": "Desmond Bane",
+          "stat": "Assists",
+          "line": 3.5,
+          "OVER": -148,
+          "UNDER": 126,
+          "dir": "OVER",
+          "odds": -148,
+          "ev": -3.8
+        },
+        {
+          "player": "LeBron James",
+          "stat": "Points",
+          "line": 16.5,
+          "OVER": -104,
+          "UNDER": -113,
+          "dir": "OVER",
+          "odds": -104,
+          "ev": -3.9
+        }
+      ],
+      "injuries": [
+        "ORL: Franz Wagner Out - Sprain",
+        "ORL: Izaiyah Nelson Out - Surgery",
+        "ORL: Noah Penda Out - Strain",
+        "ORL: Jonathan Isaac Out - Not Specified",
+        "ORL: Paolo Banchero Out - Sprain",
+        "PHI: Dominick Barlow Day-To-Day - Sprain",
+        "PHI: Jaylen Brown Out",
+        "PHI: Dean Wade Out",
+        "PHI: Ariel Hukporti Out - Surgery"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910107",
+      "homeAbbr": "BOS",
+      "awayAbbr": "WSH",
+      "homeTeam": "Boston Celtics",
+      "awayTeam": "Washington Wizards",
+      "homeRec": {
+        "wins": 17,
+        "losses": 8,
+        "pct": 0.68,
+        "summary": "17-8"
+      },
+      "awayRec": {
+        "wins": 9,
+        "losses": 16,
+        "pct": 0.36,
+        "summary": "9-16"
+      },
+      "startTime": "8:30 PM ET",
+      "pred": {
+        "h_prob": 0.797,
+        "a_prob": 0.203,
+        "h_odds": -450,
+        "a_odds": 380,
+        "h_ev": -2.6,
+        "a_ev": -2.6,
+        "h_proj": 114,
+        "a_proj": 100,
+        "total_line": 213.5,
+        "over_odds": -107,
+        "under_odds": -110,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 4,
+        "pick": "home",
+        "pick_team": "Boston Celtics",
+        "my_prob": 0.797,
+        "confidence": 80,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "Kyshawn George",
+          "stat": "Rebounds",
+          "line": 4.5,
+          "OVER": -112,
+          "UNDER": 102,
+          "dir": "OVER",
+          "odds": -112,
+          "ev": -2.3
+        },
+        {
+          "player": "AJ Dybantsa",
+          "stat": "Rebounds",
+          "line": 6.5,
+          "OVER": -131,
+          "UNDER": 118,
+          "dir": "OVER",
+          "odds": -131,
+          "ev": -2.5
+        },
+        {
+          "player": "Payton Pritchard",
+          "stat": "Assists",
+          "line": 5.5,
+          "OVER": -130,
+          "UNDER": 116,
+          "dir": "OVER",
+          "odds": -130,
+          "ev": -2.7
+        },
+        {
+          "player": "Payton Pritchard",
+          "stat": "Rebounds",
+          "line": 3.5,
+          "OVER": -114,
+          "UNDER": 100,
+          "dir": "OVER",
+          "odds": -114,
+          "ev": -3.2
+        },
+        {
+          "player": "Trae Young",
+          "stat": "Assists",
+          "line": 8.5,
+          "OVER": -103,
+          "UNDER": -112,
+          "dir": "OVER",
+          "odds": -103,
+          "ev": -3.4
+        },
+        {
+          "player": "Alex Sarr",
+          "stat": "Rebounds",
+          "line": 5.5,
+          "OVER": -102,
+          "UNDER": -113,
+          "dir": "OVER",
+          "odds": -102,
+          "ev": -3.4
+        },
+        {
+          "player": "Neemias Queta",
+          "stat": "Points",
+          "line": 11.5,
+          "OVER": -118,
+          "UNDER": 101,
+          "dir": "OVER",
+          "odds": -118,
+          "ev": -3.7
+        },
+        {
+          "player": "Neemias Queta",
+          "stat": "Rebounds",
+          "line": 8.5,
+          "OVER": 102,
+          "UNDER": -120,
+          "dir": "OVER",
+          "odds": 102,
+          "ev": -3.9
+        }
+      ],
+      "injuries": [
+        "BOS: Neemias Queta Out",
+        "BOS: Paul George Out",
+        "BOS: Payton Pritchard Out",
+        "WSH: Kyshawn George Day-To-Day - Bruise",
+        "WSH: Tristan Vukcevic Out - Pinched Nerve",
+        "WSH: Justin Champagnie Out - Not Specified",
+        "WSH: Jamir Watkins Out - Surgery"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910108",
+      "homeAbbr": "CHI",
+      "awayAbbr": "MIA",
+      "homeTeam": "Chicago Bulls",
+      "awayTeam": "Miami Heat",
+      "homeRec": {
+        "wins": 10,
+        "losses": 14,
+        "pct": 0.4166666666666667,
+        "summary": "10-14"
+      },
+      "awayRec": {
+        "wins": 16,
+        "losses": 8,
+        "pct": 0.6666666666666666,
+        "summary": "16-8"
+      },
+      "startTime": "9:00 PM ET",
+      "pred": {
+        "h_prob": 0.2822,
+        "a_prob": 0.7178,
+        "h_odds": 242,
+        "a_odds": -290,
+        "h_ev": -3.5,
+        "a_ev": -3.5,
+        "h_proj": 112,
+        "a_proj": 122,
+        "total_line": 234.5,
+        "over_odds": -112,
+        "under_odds": -108,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 5,
+        "pick": "away",
+        "pick_team": "Miami Heat",
+        "my_prob": 0.7178,
+        "confidence": 72,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "Jalen Smith",
+          "stat": "Assists",
+          "line": 1.5,
+          "OVER": -130,
+          "UNDER": 126,
+          "dir": "OVER",
+          "odds": -130,
+          "ev": -0.8
+        },
+        {
+          "player": "Matas Buzelis",
+          "stat": "Rebounds",
+          "line": 5.5,
+          "OVER": -114,
+          "UNDER": 110,
+          "dir": "OVER",
+          "odds": -114,
+          "ev": -0.9
+        },
+        {
+          "player": "Norman Powell",
+          "stat": "Rebounds",
+          "line": 2.5,
+          "OVER": 110,
+          "UNDER": -118,
+          "dir": "OVER",
+          "odds": 110,
+          "ev": -1.7
+        },
+        {
+          "player": "Bobby Portis",
+          "stat": "Points",
+          "line": 6.5,
+          "OVER": -112,
+          "UNDER": 103,
+          "dir": "OVER",
+          "odds": -112,
+          "ev": -2.0
+        },
+        {
+          "player": "Giannis Antetokounmpo",
+          "stat": "Rebounds",
+          "line": 12.5,
+          "OVER": 104,
+          "UNDER": -113,
+          "dir": "OVER",
+          "odds": 104,
+          "ev": -2.0
+        },
+        {
+          "player": "Josh Giddey",
+          "stat": "Rebounds",
+          "line": 6.5,
+          "OVER": -114,
+          "UNDER": 105,
+          "dir": "OVER",
+          "odds": -114,
+          "ev": -2.0
+        },
+        {
+          "player": "Pelle Larsson",
+          "stat": "Points",
+          "line": 10.5,
+          "OVER": -105,
+          "UNDER": -106,
+          "dir": "OVER",
+          "odds": -105,
+          "ev": -2.6
+        },
+        {
+          "player": "Jalen Smith",
+          "stat": "Rebounds",
+          "line": 7.5,
+          "OVER": 102,
+          "UNDER": -114,
+          "dir": "OVER",
+          "odds": 102,
+          "ev": -2.7
+        }
+      ],
+      "injuries": [
+        "CHI: Leonard Miller Out",
+        "CHI: Norman Powell Out",
+        "CHI: Caleb Wilson Out",
+        "MIA: Pelle Larsson Day-To-Day"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910109",
+      "homeAbbr": "DAL",
+      "awayAbbr": "MIL",
+      "homeTeam": "Dallas Mavericks",
+      "awayTeam": "Milwaukee Bucks",
+      "homeRec": {
+        "wins": 13,
+        "losses": 10,
+        "pct": 0.5652173913043478,
+        "summary": "13-10"
+      },
+      "awayRec": {
+        "wins": 5,
+        "losses": 21,
+        "pct": 0.19230769230769232,
+        "summary": "5-21"
+      },
+      "startTime": "9:00 PM ET",
+      "pred": {
+        "h_prob": 0.7123,
+        "a_prob": 0.2877,
+        "h_odds": -283,
+        "a_odds": 235,
+        "h_ev": -3.6,
+        "a_ev": -3.6,
+        "h_proj": 121,
+        "a_proj": 112,
+        "total_line": 232.5,
+        "over_odds": -107,
+        "under_odds": -110,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 6,
+        "pick": "home",
+        "pick_team": "Dallas Mavericks",
+        "my_prob": 0.7123,
+        "confidence": 71,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "Jaime Jaquez Jr",
+          "stat": "Rebounds",
+          "line": 4.5,
+          "OVER": -119,
+          "UNDER": 120,
+          "dir": "OVER",
+          "odds": -119,
+          "ev": 0.2
+        },
+        {
+          "player": "Daniel Gafford",
+          "stat": "Rebounds",
+          "line": 7.5,
+          "OVER": -115,
+          "UNDER": 108,
+          "dir": "OVER",
+          "odds": -115,
+          "ev": -1.5
+        },
+        {
+          "player": "Kel'el Ware",
+          "stat": "Rebounds",
+          "line": 9.5,
+          "OVER": -108,
+          "UNDER": 100,
+          "dir": "OVER",
+          "odds": -108,
+          "ev": -1.9
+        },
+        {
+          "player": "Tyler Herro",
+          "stat": "Assists",
+          "line": 5.5,
+          "OVER": 120,
+          "UNDER": -132,
+          "dir": "OVER",
+          "odds": 120,
+          "ev": -2.3
+        },
+        {
+          "player": "P.J. Washington",
+          "stat": "Rebounds",
+          "line": 6.5,
+          "OVER": -106,
+          "UNDER": -104,
+          "dir": "OVER",
+          "odds": -106,
+          "ev": -2.4
+        },
+        {
+          "player": "Kel'el Ware",
+          "stat": "Points",
+          "line": 13.5,
+          "OVER": -108,
+          "UNDER": -105,
+          "dir": "OVER",
+          "odds": -108,
+          "ev": -3.0
+        },
+        {
+          "player": "Jaime Jaquez Jr",
+          "stat": "Points",
+          "line": 13.5,
+          "OVER": -101,
+          "UNDER": -114,
+          "dir": "OVER",
+          "odds": -101,
+          "ev": -3.4
+        },
+        {
+          "player": "Caleb Martin",
+          "stat": "Rebounds",
+          "line": 3.5,
+          "OVER": -112,
+          "UNDER": -103,
+          "dir": "OVER",
+          "odds": -112,
+          "ev": -3.4
+        }
+      ],
+      "injuries": [
+        "DAL: Kyrie Irving Day-To-Day - Not Specified",
+        "DAL: Moussa Cisse Day-To-Day - Sprain",
+        "DAL: Sergio de Larrea Out - Strain",
+        "DAL: Jett Howard Day-To-Day",
+        "DAL: Dereck Lively II Out - Surgery",
+        "MIL: Gary Trent Jr. Day-To-Day - Soreness",
+        "MIL: Kyle Kuzma Day-To-Day - Soreness",
+        "MIL: Myles Turner Out - Sprain"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910110",
+      "homeAbbr": "MEM",
+      "awayAbbr": "GS",
+      "homeTeam": "Memphis Grizzlies",
+      "awayTeam": "Golden State Warriors",
+      "homeRec": {
+        "wins": 17,
+        "losses": 9,
+        "pct": 0.6538461538461539,
+        "summary": "17-9"
+      },
+      "awayRec": {
+        "wins": 14,
+        "losses": 10,
+        "pct": 0.5833333333333334,
+        "summary": "14-10"
+      },
+      "startTime": "9:00 PM ET",
+      "pred": {
+        "h_prob": 0.4789,
+        "a_prob": 0.5211,
+        "h_odds": 101,
+        "a_odds": -118,
+        "h_ev": -3.7,
+        "a_ev": -3.7,
+        "h_proj": 111,
+        "a_proj": 112,
+        "total_line": 223.5,
+        "over_odds": -108,
+        "under_odds": -110,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 7,
+        "pick": "away",
+        "pick_team": "Golden State Warriors",
+        "my_prob": 0.5211,
+        "confidence": 52,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "Cedric Coward",
+          "stat": "Assists",
+          "line": 3.5,
+          "OVER": -120,
+          "UNDER": 112,
+          "dir": "OVER",
+          "odds": -120,
+          "ev": -1.7
+        },
+        {
+          "player": "Brandin Podziemski",
+          "stat": "Rebounds",
+          "line": 4.5,
+          "OVER": -123,
+          "UNDER": 114,
+          "dir": "OVER",
+          "odds": -123,
+          "ev": -1.9
+        },
+        {
+          "player": "Draymond Green",
+          "stat": "Points",
+          "line": 4.5,
+          "OVER": -120,
+          "UNDER": 109,
+          "dir": "OVER",
+          "odds": -120,
+          "ev": -2.3
+        },
+        {
+          "player": "Cedric Coward",
+          "stat": "Points",
+          "line": 19.5,
+          "OVER": -106,
+          "UNDER": -106,
+          "dir": "OVER",
+          "odds": -106,
+          "ev": -2.8
+        },
+        {
+          "player": "Cedric Coward",
+          "stat": "Rebounds",
+          "line": 7.5,
+          "OVER": 104,
+          "UNDER": -118,
+          "dir": "OVER",
+          "odds": 104,
+          "ev": -3.1
+        },
+        {
+          "player": "Brandin Podziemski",
+          "stat": "Assists",
+          "line": 3.5,
+          "OVER": -126,
+          "UNDER": 110,
+          "dir": "OVER",
+          "odds": -126,
+          "ev": -3.3
+        },
+        {
+          "player": "Jaylen Wells",
+          "stat": "Rebounds",
+          "line": 2.5,
+          "OVER": -146,
+          "UNDER": 126,
+          "dir": "OVER",
+          "odds": -146,
+          "ev": -3.5
+        },
+        {
+          "player": "Brandin Podziemski",
+          "stat": "Points",
+          "line": 15.5,
+          "OVER": 102,
+          "UNDER": -119,
+          "dir": "OVER",
+          "odds": 102,
+          "ev": -3.7
+        }
+      ],
+      "injuries": [
+        "MEM: Ty Jerome Out - Strain",
+        "MEM: Cameron Boozer Out - Sprain",
+        "MEM: GG Jackson Out - Surgery",
+        "MEM: Richie Saunders Out - Surgery",
+        "GS: Gary Payton II Day-To-Day - Inflammation",
+        "GS: Draymond Green Day-To-Day - Not Specified",
+        "GS: Moses Moody Out - Surgery",
+        "GS: Jimmy Butler III Out - Surgery",
+        "GS: Kristaps Porzingis Out"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910111",
+      "homeAbbr": "HOU",
+      "awayAbbr": "NY",
+      "homeTeam": "Houston Rockets",
+      "awayTeam": "New York Knicks",
+      "homeRec": {
+        "wins": 19,
+        "losses": 6,
+        "pct": 0.76,
+        "summary": "19-6"
+      },
+      "awayRec": {
+        "wins": 13,
+        "losses": 12,
+        "pct": 0.52,
+        "summary": "13-12"
+      },
+      "startTime": "9:30 PM ET",
+      "pred": {
+        "h_prob": 0.6179,
+        "a_prob": 0.3821,
+        "h_odds": -179,
+        "a_odds": 152,
+        "h_ev": -3.7,
+        "a_ev": -3.7,
+        "h_proj": 109,
+        "a_proj": 104,
+        "total_line": 212.5,
+        "over_odds": -110,
+        "under_odds": -110,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 8,
+        "pick": "home",
+        "pick_team": "Houston Rockets",
+        "my_prob": 0.6179,
+        "confidence": 62,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "Tari Eason",
+          "stat": "Rebounds",
+          "line": 5.5,
+          "OVER": -130,
+          "UNDER": 116,
+          "dir": "OVER",
+          "odds": -130,
+          "ev": -2.7
+        },
+        {
+          "player": "Alperen Sengun",
+          "stat": "Rebounds",
+          "line": 8.5,
+          "OVER": -124,
+          "UNDER": 110,
+          "dir": "OVER",
+          "odds": -124,
+          "ev": -2.9
+        },
+        {
+          "player": "Amen Thompson",
+          "stat": "Assists",
+          "line": 3.5,
+          "OVER": -109,
+          "UNDER": -104,
+          "dir": "OVER",
+          "odds": -109,
+          "ev": -3.0
+        },
+        {
+          "player": "Marcus Smart",
+          "stat": "Points",
+          "line": 9.5,
+          "OVER": -103,
+          "UNDER": -112,
+          "dir": "OVER",
+          "odds": -103,
+          "ev": -3.4
+        },
+        {
+          "player": "Amen Thompson",
+          "stat": "Points",
+          "line": 15.5,
+          "OVER": -109,
+          "UNDER": -108,
+          "dir": "OVER",
+          "odds": -109,
+          "ev": -3.9
+        },
+        {
+          "player": "Jabari Smith Jr",
+          "stat": "Points",
+          "line": 13.5,
+          "OVER": 104,
+          "UNDER": -124,
+          "dir": "OVER",
+          "odds": 104,
+          "ev": -4.2
+        },
+        {
+          "player": "Kevin Durant",
+          "stat": "Points",
+          "line": 19.5,
+          "OVER": 102,
+          "UNDER": -122,
+          "dir": "OVER",
+          "odds": 102,
+          "ev": -4.3
+        },
+        {
+          "player": "Alperen Sengun",
+          "stat": "Points",
+          "line": 18.5,
+          "OVER": -120,
+          "UNDER": -102,
+          "dir": "OVER",
+          "odds": -120,
+          "ev": -4.8
+        }
+      ],
+      "injuries": [
+        "NY: Jalen Brunson Day-To-Day - Soreness",
+        "NY: Miles McBride Out",
+        "NY: Jordan Clarkson Out - Plantar Fasciitis"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910112",
+      "homeAbbr": "PHX",
+      "awayAbbr": "ATL",
+      "homeTeam": "Phoenix Suns",
+      "awayTeam": "Atlanta Hawks",
+      "homeRec": {
+        "wins": 10,
+        "losses": 14,
+        "pct": 0.4166666666666667,
+        "summary": "10-14"
+      },
+      "awayRec": {
+        "wins": 15,
+        "losses": 9,
+        "pct": 0.625,
+        "summary": "15-9"
+      },
+      "startTime": "10:00 PM ET",
+      "pred": {
+        "h_prob": 0.556,
+        "a_prob": 0.444,
+        "h_odds": -135,
+        "a_odds": 118,
+        "h_ev": -3.2,
+        "a_ev": -3.2,
+        "h_proj": 113,
+        "a_proj": 110,
+        "total_line": 222.5,
+        "over_odds": -106,
+        "under_odds": -106,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 9,
+        "pick": "home",
+        "pick_team": "Phoenix Suns",
+        "my_prob": 0.556,
+        "confidence": 56,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "Onyeka Okongwu",
+          "stat": "Points",
+          "line": 14.5,
+          "OVER": -106,
+          "UNDER": 100,
+          "dir": "OVER",
+          "odds": -106,
+          "ev": -1.4
+        },
+        {
+          "player": "Dyson Daniels",
+          "stat": "Points",
+          "line": 11.5,
+          "OVER": -106,
+          "UNDER": 100,
+          "dir": "OVER",
+          "odds": -106,
+          "ev": -1.4
+        },
+        {
+          "player": "Collin Gillespie",
+          "stat": "Assists",
+          "line": 3.5,
+          "OVER": 140,
+          "UNDER": -150,
+          "dir": "OVER",
+          "odds": 140,
+          "ev": -1.6
+        },
+        {
+          "player": "Collin Gillespie",
+          "stat": "Rebounds",
+          "line": 3.5,
+          "OVER": 116,
+          "UNDER": -131,
+          "dir": "OVER",
+          "odds": 116,
+          "ev": -2.9
+        },
+        {
+          "player": "Miles Bridges",
+          "stat": "Assists",
+          "line": 2.5,
+          "OVER": 116,
+          "UNDER": -135,
+          "dir": "OVER",
+          "odds": 116,
+          "ev": -3.6
+        },
+        {
+          "player": "Dillon Brooks",
+          "stat": "Rebounds",
+          "line": 3.5,
+          "OVER": 114,
+          "UNDER": -134,
+          "dir": "OVER",
+          "odds": 114,
+          "ev": -3.8
+        },
+        {
+          "player": "Kingston Flemings",
+          "stat": "Points",
+          "line": 10.5,
+          "OVER": 101,
+          "UNDER": -122,
+          "dir": "OVER",
+          "odds": 101,
+          "ev": -4.5
+        },
+        {
+          "player": "Khaman Maluach",
+          "stat": "Points",
+          "line": 8.5,
+          "OVER": -106,
+          "UNDER": -115,
+          "dir": "OVER",
+          "odds": -106,
+          "ev": -4.7
+        }
+      ],
+      "injuries": [
+        "PHX: Luke Kennard Out",
+        "PHX: Khaman Maluach Day-To-Day - Sprain",
+        "PHX: Mark Williams Out - Surgery",
+        "ATL: Luguentz Dort Out - Sprain",
+        "ATL: Jalen Johnson Out - Sprain",
+        "ATL: Mouhamed Gueye Out - Fracture",
+        "ATL: Asa Newell Out",
+        "ATL: CJ McCollum Out - Strain"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910113",
+      "homeAbbr": "UTAH",
+      "awayAbbr": "MIN",
+      "homeTeam": "Utah Jazz",
+      "awayTeam": "Minnesota Timberwolves",
+      "homeRec": {
+        "wins": 7,
+        "losses": 19,
+        "pct": 0.2692307692307692,
+        "summary": "7-19"
+      },
+      "awayRec": {
+        "wins": 19,
+        "losses": 7,
+        "pct": 0.7307692307692307,
+        "summary": "19-7"
+      },
+      "startTime": "10:00 PM ET",
+      "pred": {
+        "h_prob": 0.3512,
+        "a_prob": 0.6488,
+        "h_odds": 180,
+        "a_odds": -194,
+        "h_ev": -1.7,
+        "a_ev": -1.7,
+        "h_proj": 108,
+        "a_proj": 116,
+        "total_line": 223.5,
+        "over_odds": -115,
+        "under_odds": -105,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 10,
+        "pick": "away",
+        "pick_team": "Minnesota Timberwolves",
+        "my_prob": 0.6488,
+        "confidence": 65,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "UTAH: Jaren Jackson Jr. Out - Not Specified",
+        "UTAH: Josh Green Out - Sprain",
+        "MIN: Terrence Shannon Jr. Day-To-Day - Bruise",
+        "MIN: Joan Beringer Day-To-Day - Soreness",
+        "MIN: LaMelo Ball Out - Sprain",
+        "MIN: Jaylen Clark Out - Strain",
+        "MIN: Donte DiVincenzo Out - Surgery"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910114",
+      "homeAbbr": "LAL",
+      "awayAbbr": "NO",
+      "homeTeam": "Los Angeles Lakers",
+      "awayTeam": "New Orleans Pelicans",
+      "homeRec": {
+        "wins": 18,
+        "losses": 6,
+        "pct": 0.75,
+        "summary": "18-6"
+      },
+      "awayRec": {
+        "wins": 8,
+        "losses": 18,
+        "pct": 0.3076923076923077,
+        "summary": "8-18"
+      },
+      "startTime": "11:00 PM ET",
+      "pred": {
+        "h_prob": 0.6996,
+        "a_prob": 0.3004,
+        "h_odds": -253,
+        "a_odds": 225,
+        "h_ev": -2.4,
+        "a_ev": -2.4,
+        "h_proj": 119,
+        "a_proj": 110,
+        "total_line": 228.5,
+        "over_odds": -105,
+        "under_odds": -110,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 11,
+        "pick": "home",
+        "pick_team": "Los Angeles Lakers",
+        "my_prob": 0.6996,
+        "confidence": 70,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "Zion Williamson",
+          "stat": "Assists",
+          "line": 3.5,
+          "OVER": -114,
+          "UNDER": -114,
+          "dir": "OVER",
+          "odds": -114,
+          "ev": -6.1
+        },
+        {
+          "player": "Quentin Grimes",
+          "stat": "Rebounds",
+          "line": 3.5,
+          "OVER": -114,
+          "UNDER": -114,
+          "dir": "OVER",
+          "odds": -114,
+          "ev": -6.1
+        },
+        {
+          "player": "Austin Reaves",
+          "stat": "Assists",
+          "line": 6.5,
+          "OVER": -108,
+          "UNDER": -122,
+          "dir": "OVER",
+          "odds": -108,
+          "ev": -6.4
+        },
+        {
+          "player": "Zion Williamson",
+          "stat": "Points",
+          "line": 22.5,
+          "OVER": -108,
+          "UNDER": -122,
+          "dir": "OVER",
+          "odds": -108,
+          "ev": -6.4
+        },
+        {
+          "player": "Austin Reaves",
+          "stat": "Points",
+          "line": 29.5,
+          "OVER": -108,
+          "UNDER": -122,
+          "dir": "OVER",
+          "odds": -108,
+          "ev": -6.4
+        },
+        {
+          "player": "Michael Porter Jr.",
+          "stat": "Assists",
+          "line": 2.5,
+          "OVER": 148,
+          "UNDER": -200,
+          "dir": "OVER",
+          "odds": 148,
+          "ev": -6.5
+        },
+        {
+          "player": "Michael Porter Jr.",
+          "stat": "Points",
+          "line": 19.5,
+          "OVER": 100,
+          "UNDER": -132,
+          "dir": "OVER",
+          "odds": 100,
+          "ev": -6.5
+        },
+        {
+          "player": "Quentin Grimes",
+          "stat": "Points",
+          "line": 16.5,
+          "OVER": -106,
+          "UNDER": -125,
+          "dir": "OVER",
+          "odds": -106,
+          "ev": -6.6
+        }
+      ],
+      "injuries": [
+        "LAL: Luka Doncic Out - Bruise",
+        "NO: Bennedict Mathurin Out",
+        "NO: Karlo Matkovic Out - Soreness"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    }
+  ]
+}
