@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401910104",
@@ -55,8 +55,8 @@
         "TOR: Trayce Jackson-Davis Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "TOR 99\u2013110 CHA",
       "tot_result": null
     },
     {
@@ -117,8 +117,8 @@
         "BKN: Nolan Traore Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "BKN 108\u2013106 DET",
       "tot_result": null
     },
     {
@@ -261,8 +261,8 @@
         "PHI: Ariel Hukporti Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "PHI 101\u2013133 ORL",
       "tot_result": null
     },
     {
@@ -403,8 +403,8 @@
         "WSH: Jamir Watkins Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "WSH 103\u2013134 BOS",
       "tot_result": null
     },
     {
@@ -542,8 +542,8 @@
         "MIA: Pelle Larsson Day-To-Day"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "MIA 125\u2013120 CHI",
       "tot_result": null
     },
     {
@@ -685,8 +685,8 @@
         "MIL: Myles Turner Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "MIL 104\u2013119 DAL",
       "tot_result": null
     },
     {
@@ -829,8 +829,8 @@
         "GS: Kristaps Porzingis Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "GS 129\u2013135 MEM",
       "tot_result": null
     },
     {
@@ -967,8 +967,8 @@
         "NY: Jordan Clarkson Out - Plantar Fasciitis"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "NY 113\u2013107 HOU",
       "tot_result": null
     },
     {
@@ -1110,8 +1110,8 @@
         "ATL: CJ McCollum Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "ATL 106\u2013124 PHX",
       "tot_result": null
     },
     {
@@ -1171,8 +1171,8 @@
         "MIN: Donte DiVincenzo Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "MIN 119\u2013115 UTAH",
       "tot_result": null
     },
     {
@@ -1309,8 +1309,8 @@
         "NO: Karlo Matkovic Out - Soreness"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "NO 103\u2013111 LAL",
       "tot_result": null
     }
   ]
