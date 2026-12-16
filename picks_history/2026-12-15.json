@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401910115",
@@ -139,8 +139,8 @@
         "SA: Keldon Johnson Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "SA 117\u2013113 CLE",
       "tot_result": null
     },
     {
@@ -280,8 +280,8 @@
         "DEN: Spencer Jones Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "DEN 120\u2013111 POR",
       "tot_result": null
     }
   ]
