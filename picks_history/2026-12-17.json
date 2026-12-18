@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401910130",
@@ -143,8 +143,8 @@
         "POR: Shaedon Sharpe Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "POR 108\u2013100 IND",
       "tot_result": null
     },
     {
@@ -288,8 +288,8 @@
         "DAL: P.J. Washington Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "DAL 108\u2013111 PHI",
       "tot_result": null
     },
     {
@@ -432,8 +432,8 @@
         "ATL: Henri Veesaar Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "ATL 122\u2013115 DEN",
       "tot_result": null
     }
   ]
