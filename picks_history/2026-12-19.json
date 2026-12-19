@@ -1,0 +1,573 @@
+{
+  "date": "2026-12-19",
+  "graded": false,
+  "games": [
+    {
+      "espn_id": "401910145",
+      "homeAbbr": "CHA",
+      "awayAbbr": "POR",
+      "homeTeam": "Charlotte Hornets",
+      "awayTeam": "Portland Trail Blazers",
+      "homeRec": {
+        "wins": 9,
+        "losses": 17,
+        "pct": 0.34615384615384615,
+        "summary": "9-17"
+      },
+      "awayRec": {
+        "wins": 16,
+        "losses": 11,
+        "pct": 0.5925925925925926,
+        "summary": "16-11"
+      },
+      "startTime": "7:00 PM ET",
+      "pred": {
+        "h_prob": 0.4078,
+        "a_prob": 0.5922,
+        "h_odds": 136,
+        "a_odds": -160,
+        "h_ev": -3.8,
+        "a_ev": -3.8,
+        "h_proj": 105,
+        "a_proj": 108,
+        "total_line": 213.5,
+        "over_odds": -110,
+        "under_odds": -108,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 1,
+        "pick": "away",
+        "pick_team": "Portland Trail Blazers",
+        "my_prob": 0.5922,
+        "confidence": 59,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "Ja Morant",
+          "stat": "Assists",
+          "line": 5.5,
+          "OVER": -128,
+          "UNDER": 112,
+          "dir": "OVER",
+          "odds": -128,
+          "ev": -3.2
+        },
+        {
+          "player": "Moussa Diabate",
+          "stat": "Points",
+          "line": 9.5,
+          "OVER": 100,
+          "UNDER": -115,
+          "dir": "OVER",
+          "odds": 100,
+          "ev": -3.4
+        },
+        {
+          "player": "Ja Morant",
+          "stat": "Rebounds",
+          "line": 3.5,
+          "OVER": 118,
+          "UNDER": -136,
+          "dir": "OVER",
+          "odds": 118,
+          "ev": -3.4
+        },
+        {
+          "player": "Jrue Holiday",
+          "stat": "Points",
+          "line": 10.5,
+          "OVER": -108,
+          "UNDER": -107,
+          "dir": "OVER",
+          "odds": -108,
+          "ev": -3.5
+        },
+        {
+          "player": "Ja Morant",
+          "stat": "Points",
+          "line": 19.5,
+          "OVER": -110,
+          "UNDER": -106,
+          "dir": "OVER",
+          "odds": -110,
+          "ev": -3.7
+        },
+        {
+          "player": "Brandon Miller",
+          "stat": "Points",
+          "line": 19.5,
+          "OVER": -103,
+          "UNDER": -115,
+          "dir": "OVER",
+          "odds": -103,
+          "ev": -4.1
+        },
+        {
+          "player": "Naz Reid",
+          "stat": "Rebounds",
+          "line": 7.5,
+          "OVER": -106,
+          "UNDER": -113,
+          "dir": "OVER",
+          "odds": -106,
+          "ev": -4.3
+        },
+        {
+          "player": "Brandon Miller",
+          "stat": "Rebounds",
+          "line": 4.5,
+          "OVER": -107,
+          "UNDER": -113,
+          "dir": "OVER",
+          "odds": -107,
+          "ev": -4.5
+        }
+      ],
+      "injuries": [
+        "CHA: Brandon Miller Day-To-Day",
+        "CHA: Kon Knueppel Out - Strain",
+        "POR: Yang Hansen Out - Sprain",
+        "POR: Jrue Holiday Out - Strain",
+        "POR: Damian Lillard Out - Soreness",
+        "POR: Vit Krejci Out",
+        "POR: Shaedon Sharpe Out - Surgery"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910146",
+      "homeAbbr": "ATL",
+      "awayAbbr": "ORL",
+      "homeTeam": "Atlanta Hawks",
+      "awayTeam": "Orlando Magic",
+      "homeRec": {
+        "wins": 16,
+        "losses": 10,
+        "pct": 0.6153846153846154,
+        "summary": "16-10"
+      },
+      "awayRec": {
+        "wins": 14,
+        "losses": 12,
+        "pct": 0.5384615384615384,
+        "summary": "14-12"
+      },
+      "startTime": "8:00 PM ET",
+      "pred": {
+        "h_prob": 0.614,
+        "a_prob": 0.386,
+        "h_odds": -175,
+        "a_odds": 150,
+        "h_ev": -3.5,
+        "a_ev": -3.5,
+        "h_proj": 111,
+        "a_proj": 106,
+        "total_line": 216.5,
+        "over_odds": -108,
+        "under_odds": -108,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 2,
+        "pick": "home",
+        "pick_team": "Atlanta Hawks",
+        "my_prob": 0.614,
+        "confidence": 61,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "Jalen Suggs",
+          "stat": "Assists",
+          "line": 5.5,
+          "OVER": -102,
+          "UNDER": -105,
+          "dir": "OVER",
+          "odds": -102,
+          "ev": -1.7
+        },
+        {
+          "player": "Anthony Black",
+          "stat": "Rebounds",
+          "line": 4.5,
+          "OVER": 102,
+          "UNDER": -113,
+          "dir": "OVER",
+          "odds": 102,
+          "ev": -2.5
+        },
+        {
+          "player": "Dyson Daniels",
+          "stat": "Rebounds",
+          "line": 8.5,
+          "OVER": 106,
+          "UNDER": -119,
+          "dir": "OVER",
+          "odds": 106,
+          "ev": -2.8
+        },
+        {
+          "player": "Anthony Black",
+          "stat": "Points",
+          "line": 14.5,
+          "OVER": 100,
+          "UNDER": -117,
+          "dir": "OVER",
+          "odds": 100,
+          "ev": -3.8
+        },
+        {
+          "player": "Tristan da Silva",
+          "stat": "Rebounds",
+          "line": 4.5,
+          "OVER": 132,
+          "UNDER": -158,
+          "dir": "OVER",
+          "odds": 132,
+          "ev": -4.2
+        },
+        {
+          "player": "Nickeil Alexander-Walker",
+          "stat": "Points",
+          "line": 23.5,
+          "OVER": -103,
+          "UNDER": -118,
+          "dir": "OVER",
+          "odds": -103,
+          "ev": -4.6
+        },
+        {
+          "player": "Luguentz Dort",
+          "stat": "Rebounds",
+          "line": 3.5,
+          "OVER": -118,
+          "UNDER": -103,
+          "dir": "OVER",
+          "odds": -118,
+          "ev": -4.6
+        },
+        {
+          "player": "Wendell Carter Jr",
+          "stat": "Points",
+          "line": 10.5,
+          "OVER": -114,
+          "UNDER": -107,
+          "dir": "OVER",
+          "odds": -114,
+          "ev": -4.7
+        }
+      ],
+      "injuries": [
+        "ATL: Aaron Wiggins Out - Tendinitis",
+        "ATL: Mouhamed Gueye Out - Fracture",
+        "ATL: CJ McCollum Out - Strain",
+        "ATL: Jalen Johnson Out - Sprain",
+        "ATL: Asa Newell Out",
+        "ORL: Wendell Carter Jr. Day-To-Day - Sprain",
+        "ORL: Noah Penda Out - Strain",
+        "ORL: Jonathan Isaac Out - Not Specified",
+        "ORL: Paolo Banchero Out - Sprain",
+        "ORL: Franz Wagner Out - Sprain"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910147",
+      "homeAbbr": "DAL",
+      "awayAbbr": "CHI",
+      "homeTeam": "Dallas Mavericks",
+      "awayTeam": "Chicago Bulls",
+      "homeRec": {
+        "wins": 15,
+        "losses": 11,
+        "pct": 0.5769230769230769,
+        "summary": "15-11"
+      },
+      "awayRec": {
+        "wins": 12,
+        "losses": 15,
+        "pct": 0.4444444444444444,
+        "summary": "12-15"
+      },
+      "startTime": "9:00 PM ET",
+      "pred": {
+        "h_prob": 0.6893,
+        "a_prob": 0.3107,
+        "h_odds": -238,
+        "a_odds": 215,
+        "h_ev": -2.1,
+        "a_ev": -2.1,
+        "h_proj": 118,
+        "a_proj": 108,
+        "total_line": 226.5,
+        "over_odds": -110,
+        "under_odds": -108,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 3,
+        "pick": "home",
+        "pick_team": "Dallas Mavericks",
+        "my_prob": 0.6893,
+        "confidence": 69,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "Zaccharie Risacher",
+          "stat": "Points",
+          "line": 10.5,
+          "OVER": -109,
+          "UNDER": -104,
+          "dir": "OVER",
+          "odds": -109,
+          "ev": -3.0
+        },
+        {
+          "player": "Naji Marshall",
+          "stat": "Points",
+          "line": 12.5,
+          "OVER": -111,
+          "UNDER": -104,
+          "dir": "OVER",
+          "odds": -111,
+          "ev": -3.5
+        },
+        {
+          "player": "Nic Claxton",
+          "stat": "Points",
+          "line": 11.5,
+          "OVER": -108,
+          "UNDER": -108,
+          "dir": "OVER",
+          "odds": -108,
+          "ev": -3.7
+        },
+        {
+          "player": "Matas Buzelis",
+          "stat": "Points",
+          "line": 17.5,
+          "OVER": -106,
+          "UNDER": -112,
+          "dir": "OVER",
+          "odds": -106,
+          "ev": -4.1
+        },
+        {
+          "player": "Josh Giddey",
+          "stat": "Points",
+          "line": 13.5,
+          "OVER": 100,
+          "UNDER": -119,
+          "dir": "OVER",
+          "odds": 100,
+          "ev": -4.2
+        },
+        {
+          "player": "Caleb Martin",
+          "stat": "Assists",
+          "line": 2.5,
+          "OVER": -138,
+          "UNDER": 115,
+          "dir": "OVER",
+          "odds": -138,
+          "ev": -4.3
+        },
+        {
+          "player": "Daniel Gafford",
+          "stat": "Points",
+          "line": 13.5,
+          "OVER": -118,
+          "UNDER": -102,
+          "dir": "OVER",
+          "odds": -118,
+          "ev": -4.4
+        },
+        {
+          "player": "Isaac Okoro",
+          "stat": "Points",
+          "line": 9.5,
+          "OVER": -104,
+          "UNDER": -116,
+          "dir": "OVER",
+          "odds": -104,
+          "ev": -4.5
+        }
+      ],
+      "injuries": [
+        "DAL: Jett Howard Out - Sprain",
+        "DAL: Sergio de Larrea Out - Strain",
+        "DAL: Tarik Biberovic Out - Inflammation",
+        "DAL: Kyrie Irving Out - Not Specified",
+        "DAL: P.J. Washington Out - Sprain",
+        "CHI: Noa Essengue Day-To-Day",
+        "CHI: Caleb Wilson Out"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910148",
+      "homeAbbr": "DEN",
+      "awayAbbr": "LAL",
+      "homeTeam": "Denver Nuggets",
+      "awayTeam": "Los Angeles Lakers",
+      "homeRec": {
+        "wins": 14,
+        "losses": 11,
+        "pct": 0.56,
+        "summary": "14-11"
+      },
+      "awayRec": {
+        "wins": 21,
+        "losses": 6,
+        "pct": 0.7777777777777778,
+        "summary": "21-6"
+      },
+      "startTime": "10:00 PM ET",
+      "pred": {
+        "h_prob": 0.6644,
+        "a_prob": 0.3356,
+        "h_odds": -215,
+        "a_odds": 190,
+        "h_ev": -2.7,
+        "a_ev": -2.7,
+        "h_proj": 120,
+        "a_proj": 112,
+        "total_line": 232.5,
+        "over_odds": -108,
+        "under_odds": -107,
+        "prob_source": "odds"
+      },
+      "ai": {
+        "game": 4,
+        "pick": "home",
+        "pick_team": "Denver Nuggets",
+        "my_prob": 0.6644,
+        "confidence": 66,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [
+        {
+          "player": "DeMar DeRozan",
+          "stat": "Points",
+          "line": 10.5,
+          "OVER": 103,
+          "UNDER": -108,
+          "dir": "OVER",
+          "odds": 103,
+          "ev": -1.2
+        },
+        {
+          "player": "Luka Doncic",
+          "stat": "Rebounds",
+          "line": 6.5,
+          "OVER": -114,
+          "UNDER": 102,
+          "dir": "OVER",
+          "odds": -114,
+          "ev": -2.7
+        },
+        {
+          "player": "Christian Braun",
+          "stat": "Points",
+          "line": 11.5,
+          "OVER": -106,
+          "UNDER": -106,
+          "dir": "OVER",
+          "odds": -106,
+          "ev": -2.8
+        },
+        {
+          "player": "Jamal Murray",
+          "stat": "Assists",
+          "line": 5.5,
+          "OVER": -133,
+          "UNDER": 114,
+          "dir": "OVER",
+          "odds": -133,
+          "ev": -3.7
+        },
+        {
+          "player": "Christian Braun",
+          "stat": "Rebounds",
+          "line": 4.5,
+          "OVER": 111,
+          "UNDER": -130,
+          "dir": "OVER",
+          "odds": 111,
+          "ev": -3.8
+        },
+        {
+          "player": "Derrick Jones Jr.",
+          "stat": "Rebounds",
+          "line": 3.5,
+          "OVER": -107,
+          "UNDER": -110,
+          "dir": "OVER",
+          "odds": -107,
+          "ev": -3.9
+        },
+        {
+          "player": "Jake LaRavia",
+          "stat": "Rebounds",
+          "line": 4.5,
+          "OVER": -106,
+          "UNDER": -111,
+          "dir": "OVER",
+          "odds": -106,
+          "ev": -3.9
+        },
+        {
+          "player": "Christian Braun",
+          "stat": "Assists",
+          "line": 2.5,
+          "OVER": 115,
+          "UNDER": -136,
+          "dir": "OVER",
+          "odds": 115,
+          "ev": -4.0
+        }
+      ],
+      "injuries": [
+        "DEN: Trevon Brazile Out - Sprain",
+        "LAL: Matisse Thybulle Day-To-Day - Bruise",
+        "LAL: Bronny James Out"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401910133",
@@ -140,8 +140,8 @@
         "OKC: Chet Holmgren Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "OKC 109\u2013121 CHA",
       "tot_result": null
     },
     {
@@ -282,8 +282,8 @@
         "NY: Jordan Clarkson Out - Plantar Fasciitis"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "NY 105\u2013108 WSH",
       "tot_result": null
     },
     {
@@ -427,8 +427,8 @@
         "GS: Jimmy Butler III Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "GS 112\u2013115 TOR",
       "tot_result": null
     },
     {
@@ -566,8 +566,8 @@
         "UTAH: Josh Green Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "UTAH 129\u2013144 BOS",
       "tot_result": null
     },
     {
@@ -708,8 +708,8 @@
         "ORL: Franz Wagner Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "ORL 101\u201397 BKN",
       "tot_result": null
     },
     {
@@ -849,8 +849,8 @@
         "CLE: Nae'Qwan Tomlin Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "CLE 109\u2013118 DET",
       "tot_result": null
     },
     {
@@ -909,8 +909,8 @@
         "LAC: Jordan Miller Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "LAC 106\u2013117 MIA",
       "tot_result": null
     },
     {
@@ -1050,8 +1050,8 @@
         "HOU: Steven Adams Day-To-Day"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "HOU 131\u2013104 MEM",
       "tot_result": null
     },
     {
@@ -1194,8 +1194,8 @@
         "PHX: Mark Williams Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "PHX 119\u2013113 MIL",
       "tot_result": null
     },
     {
@@ -1335,8 +1335,8 @@
         "LAL: Bronny James Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "LAL 131\u2013116 MIN",
       "tot_result": null
     },
     {
@@ -1476,8 +1476,8 @@
         "SAC: Ben Simmons Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "SAC 123\u2013112 NO",
       "tot_result": null
     },
     {
@@ -1616,8 +1616,8 @@
         "CHI: Caleb Wilson Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "CHI 111\u2013107 SA",
       "tot_result": null
     }
   ]
