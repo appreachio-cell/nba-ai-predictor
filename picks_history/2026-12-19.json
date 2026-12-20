@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401910145",
@@ -140,8 +140,8 @@
         "POR: Shaedon Sharpe Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "POR 119\u2013108 CHA",
       "tot_result": null
     },
     {
@@ -285,8 +285,8 @@
         "ORL: Franz Wagner Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "ORL 91\u201399 ATL",
       "tot_result": null
     },
     {
@@ -427,8 +427,8 @@
         "CHI: Caleb Wilson Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "CHI 107\u2013128 DAL",
       "tot_result": null
     },
     {
@@ -565,8 +565,8 @@
         "LAL: Bronny James Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "LAL 114\u2013106 DEN",
       "tot_result": null
     }
   ]
