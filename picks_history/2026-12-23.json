@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401910172",
@@ -141,8 +141,8 @@
         "DET: Taurean Prince Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "DET 102\u2013129 ATL",
       "tot_result": null
     },
     {
@@ -283,8 +283,8 @@
         "CHA: Kon Knueppel Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "CHA 129\u2013114 ORL",
       "tot_result": null
     },
     {
@@ -425,8 +425,8 @@
         "CLE: Nae'Qwan Tomlin Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "CLE 125\u2013112 WSH",
       "tot_result": null
     },
     {
@@ -567,8 +567,8 @@
         "POR: Shaedon Sharpe Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "POR 104\u2013107 BOS",
       "tot_result": null
     },
     {
@@ -707,8 +707,8 @@
         "SA: Keldon Johnson Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "SA 94\u201390 BKN",
       "tot_result": null
     },
     {
@@ -846,8 +846,8 @@
         "CHI: Jalen Smith Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "CHI 143\u2013110 MIA",
       "tot_result": null
     },
     {
@@ -988,8 +988,8 @@
         "UTAH: Darryn Peterson Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "UTAH 127\u2013114 NY",
       "tot_result": null
     },
     {
@@ -1130,8 +1130,8 @@
         "HOU: Jabari Smith Jr. Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "HOU 124\u201397 PHI",
       "tot_result": null
     },
     {
@@ -1275,8 +1275,8 @@
         "TOR: Kawhi Leonard Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "TOR 104\u2013141 MEM",
       "tot_result": null
     },
     {
@@ -1420,8 +1420,8 @@
         "MIN: Joan Beringer Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "MIN 104\u201396 MIL",
       "tot_result": null
     },
     {
@@ -1563,8 +1563,8 @@
         "OKC: Thomas Sorber Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "OKC 108\u201398 NO",
       "tot_result": null
     },
     {
@@ -1708,8 +1708,8 @@
         "IND: Ivica Zubac Day-To-Day - Soreness"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "IND 111\u201382 PHX",
       "tot_result": null
     },
     {
@@ -1845,8 +1845,8 @@
         "DEN: Trevon Brazile Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "DEN 132\u2013110 LAL",
       "tot_result": null
     },
     {
@@ -1990,8 +1990,8 @@
         "DAL: P.J. Washington Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "DAL 117\u2013111 SAC",
       "tot_result": null
     },
     {
@@ -2053,8 +2053,8 @@
         "GS: Moses Moody Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "GS 109\u2013114 LAC",
       "tot_result": null
     }
   ]
