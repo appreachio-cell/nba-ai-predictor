@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401909098",
@@ -134,8 +134,8 @@
         "BOS: Amari Williams Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "MIA 85\u2013131 BOS",
       "tot_result": null
     },
     {
@@ -273,8 +273,8 @@
         "PHI: Ariel Hukporti Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "PHI 126\u2013104 LAL",
       "tot_result": null
     },
     {
@@ -418,8 +418,8 @@
         "OKC: Cason Wallace Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "OKC 114\u2013107 MIN",
       "tot_result": null
     },
     {
@@ -562,8 +562,8 @@
         "DEN: DeMar DeRozan Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "DEN 116\u2013108 GS",
       "tot_result": null
     }
   ]
