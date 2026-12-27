@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401910187",
@@ -141,8 +141,8 @@
         "POR: Shaedon Sharpe Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "POR 113\u2013123 WSH",
       "tot_result": null
     },
     {
@@ -285,8 +285,8 @@
         "CHA: Kon Knueppel Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "CHA 111\u2013107 ATL",
       "tot_result": null
     },
     {
@@ -427,8 +427,8 @@
         "IND: Ben Sheppard Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "IND 118\u2013114 UTAH",
       "tot_result": null
     },
     {
@@ -563,8 +563,8 @@
         "BKN: Nolan Traore Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "NO 110\u2013113 BKN",
       "tot_result": null
     },
     {
@@ -708,8 +708,8 @@
         "TOR: Kawhi Leonard Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "TOR 84\u201394 ORL",
       "tot_result": null
     },
     {
@@ -850,8 +850,8 @@
         "DET: Taurean Prince Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "DET 115\u2013106 CHI",
       "tot_result": null
     },
     {
@@ -994,8 +994,8 @@
         "PHX: Mark Williams Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "PHX 109\u2013117 DAL",
       "tot_result": null
     },
     {
@@ -1057,8 +1057,8 @@
         "MEM: GG Jackson Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "MEM 122\u2013100 LAC",
       "tot_result": null
     }
   ]
