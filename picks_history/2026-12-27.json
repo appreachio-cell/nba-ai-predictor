@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401910195",
@@ -138,8 +138,8 @@
         "OKC: Ajay Mitchell Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "OKC 119\u2013102 HOU",
       "tot_result": null
     },
     {
@@ -199,8 +199,8 @@
         "WSH: Jamir Watkins Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "WSH 104\u2013123 CLE",
       "tot_result": null
     },
     {
@@ -257,8 +257,8 @@
         "CHA: Kon Knueppel Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "CHA 129\u2013123 MIA",
       "tot_result": null
     },
     {
@@ -315,8 +315,8 @@
         "BKN: Nolan Traore Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "BKN 106\u2013115 NY",
       "tot_result": null
     },
     {
@@ -378,8 +378,8 @@
         "MIL: Myles Turner Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "MIL 92\u2013113 ORL",
       "tot_result": null
     },
     {
@@ -438,8 +438,8 @@
         "UTAH: Darryn Peterson Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "UTAH 122\u2013117 SAC",
       "tot_result": null
     },
     {
@@ -501,8 +501,8 @@
         "POR: Shaedon Sharpe Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "POR 97\u2013104 DET",
       "tot_result": null
     },
     {
@@ -565,8 +565,8 @@
         "ATL: Jalen Johnson Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "ATL 96\u2013132 SA",
       "tot_result": null
     },
     {
@@ -628,8 +628,8 @@
         "IND: Ben Sheppard Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "IND 102\u2013125 DEN",
       "tot_result": null
     },
     {
@@ -692,8 +692,8 @@
         "MIN: Jaylen Clark Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "MIN 104\u2013105 GS",
       "tot_result": null
     },
     {
@@ -752,8 +752,8 @@
         "PHI: Ariel Hukporti Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "PHI 119\u2013117 LAC",
       "tot_result": null
     },
     {
@@ -813,8 +813,8 @@
         "MEM: GG Jackson Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "MEM 98\u2013110 LAL",
       "tot_result": null
     }
   ]
