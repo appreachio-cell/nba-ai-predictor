@@ -1,0 +1,554 @@
+{
+  "date": "2026-12-29",
+  "graded": false,
+  "games": [
+    {
+      "espn_id": "401910211",
+      "homeAbbr": "ATL",
+      "awayAbbr": "CHI",
+      "homeTeam": "Atlanta Hawks",
+      "awayTeam": "Chicago Bulls",
+      "homeRec": {
+        "wins": 18,
+        "losses": 13,
+        "pct": 0.5806451612903226,
+        "summary": "18-13"
+      },
+      "awayRec": {
+        "wins": 13,
+        "losses": 18,
+        "pct": 0.41935483870967744,
+        "summary": "13-18"
+      },
+      "startTime": "8:00 PM ET",
+      "pred": {
+        "h_prob": 0.5988779803646564,
+        "a_prob": 0.40112201963534355,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 118,
+        "a_proj": 114,
+        "total_line": 231.5,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 1,
+        "pick": "home",
+        "pick_team": "Atlanta Hawks",
+        "my_prob": 0.5988779803646564,
+        "confidence": 60,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "ATL: Mouhamed Gueye Out - Fracture",
+        "ATL: Aaron Wiggins Out - Tendinitis",
+        "ATL: Jalen Johnson Out - Sprain",
+        "ATL: Corey Kispert Day-To-Day",
+        "ATL: CJ McCollum Out - Strain",
+        "CHI: Nic Claxton Day-To-Day",
+        "CHI: Jalen Smith Out - Strain"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910212",
+      "homeAbbr": "CHA",
+      "awayAbbr": "ORL",
+      "homeTeam": "Charlotte Hornets",
+      "awayTeam": "Orlando Magic",
+      "homeRec": {
+        "wins": 13,
+        "losses": 18,
+        "pct": 0.41935483870967744,
+        "summary": "13-18"
+      },
+      "awayRec": {
+        "wins": 17,
+        "losses": 14,
+        "pct": 0.5483870967741935,
+        "summary": "17-14"
+      },
+      "startTime": "8:00 PM ET",
+      "pred": {
+        "h_prob": 0.4587554269175108,
+        "a_prob": 0.5412445730824892,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 102,
+        "a_proj": 104,
+        "total_line": 206.5,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 2,
+        "pick": "away",
+        "pick_team": "Orlando Magic",
+        "my_prob": 0.5412445730824892,
+        "confidence": 54,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "CHA: Moussa Diabate Out",
+        "CHA: Coby White Out - Strain",
+        "CHA: Naz Reid Day-To-Day - Tendinitis",
+        "CHA: Kon Knueppel Out - Strain",
+        "ORL: Jonathan Isaac Out - Not Specified",
+        "ORL: Paolo Banchero Out - Sprain",
+        "ORL: Jase Richardson Out",
+        "ORL: Franz Wagner Out - Sprain",
+        "ORL: Goga Bitadze Out - Ruptured"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910213",
+      "homeAbbr": "IND",
+      "awayAbbr": "LAC",
+      "homeTeam": "Indiana Pacers",
+      "awayTeam": "LA Clippers",
+      "homeRec": {
+        "wins": 14,
+        "losses": 18,
+        "pct": 0.4375,
+        "summary": "14-18"
+      },
+      "awayRec": {
+        "wins": 6,
+        "losses": 25,
+        "pct": 0.1935483870967742,
+        "summary": "6-25"
+      },
+      "startTime": "8:00 PM ET",
+      "pred": {
+        "h_prob": 0.7138986724464915,
+        "a_prob": 0.2861013275535085,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 117,
+        "a_proj": 108,
+        "total_line": 224.5,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 3,
+        "pick": "home",
+        "pick_team": "Indiana Pacers",
+        "my_prob": 0.7138986724464915,
+        "confidence": 71,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "IND: Jarace Walker Day-To-Day",
+        "IND: Pascal Siakam Day-To-Day",
+        "IND: Tyrese Haliburton Out - Strain",
+        "IND: Quenton Jackson Out - Fracture",
+        "IND: Ben Sheppard Out",
+        "LAC: Isaiah Jackson Out",
+        "LAC: Baba Miller Day-To-Day - Soreness",
+        "LAC: Darius Garland Day-To-Day - Sprain",
+        "LAC: Bradley Beal Out - Inflammation",
+        "LAC: Jordan Miller Out - Surgery"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910214",
+      "homeAbbr": "DAL",
+      "awayAbbr": "MIA",
+      "homeTeam": "Dallas Mavericks",
+      "awayTeam": "Miami Heat",
+      "homeRec": {
+        "wins": 19,
+        "losses": 11,
+        "pct": 0.6333333333333333,
+        "summary": "19-11"
+      },
+      "awayRec": {
+        "wins": 20,
+        "losses": 12,
+        "pct": 0.625,
+        "summary": "20-12"
+      },
+      "startTime": "9:00 PM ET",
+      "pred": {
+        "h_prob": 0.5206275421266706,
+        "a_prob": 0.4793724578733294,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 116,
+        "a_proj": 116,
+        "total_line": 231.5,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 4,
+        "pick": "home",
+        "pick_team": "Dallas Mavericks",
+        "my_prob": 0.5206275421266706,
+        "confidence": 52,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "DAL: Tobi Lawal Out - Pinched Nerve",
+        "DAL: P.J. Washington Out - Sprain",
+        "DAL: Kyrie Irving Out - Not Specified",
+        "DAL: Dereck Lively II Out - Surgery",
+        "DAL: Jett Howard Out - Sprain"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910215",
+      "homeAbbr": "MEM",
+      "awayAbbr": "SA",
+      "homeTeam": "Memphis Grizzlies",
+      "awayTeam": "San Antonio Spurs",
+      "homeRec": {
+        "wins": 22,
+        "losses": 12,
+        "pct": 0.6470588235294118,
+        "summary": "22-12"
+      },
+      "awayRec": {
+        "wins": 28,
+        "losses": 6,
+        "pct": 0.8235294117647058,
+        "summary": "28-6"
+      },
+      "startTime": "9:00 PM ET",
+      "pred": {
+        "h_prob": 0.45679012345679015,
+        "a_prob": 0.5432098765432098,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 105,
+        "a_proj": 107,
+        "total_line": 212.0,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 5,
+        "pick": "away",
+        "pick_team": "San Antonio Spurs",
+        "my_prob": 0.5432098765432098,
+        "confidence": 54,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "MEM: Quinten Post Out - Sprain",
+        "MEM: Kris Murray Day-To-Day - Soreness",
+        "MEM: Karim Lopez Out - Strain",
+        "MEM: Lawson Lovering Day-To-Day - Sprain",
+        "MEM: Ty Jerome Out - Strain",
+        "SA: Jordan McLaughlin Day-To-Day",
+        "SA: Victor Wembanyama Day-To-Day - Sprain",
+        "SA: Maliq Brown Day-To-Day",
+        "SA: Jayden Quaintance Out - Surgery",
+        "SA: De'Aaron Fox Out - Strain"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910216",
+      "homeAbbr": "OKC",
+      "awayAbbr": "MIL",
+      "homeTeam": "Oklahoma City Thunder",
+      "awayTeam": "Milwaukee Bucks",
+      "homeRec": {
+        "wins": 18,
+        "losses": 14,
+        "pct": 0.5625,
+        "summary": "18-14"
+      },
+      "awayRec": {
+        "wins": 5,
+        "losses": 28,
+        "pct": 0.15151515151515152,
+        "summary": "5-28"
+      },
+      "startTime": "9:00 PM ET",
+      "pred": {
+        "h_prob": 0.8004987531172071,
+        "a_prob": 0.19950124688279292,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 119,
+        "a_proj": 106,
+        "total_line": 224.5,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 6,
+        "pick": "home",
+        "pick_team": "Oklahoma City Thunder",
+        "my_prob": 0.8004987531172071,
+        "confidence": 80,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "OKC: Jaylin Williams Out",
+        "OKC: Ajay Mitchell Out",
+        "OKC: Jalen Williams Out - Fracture",
+        "OKC: Thomas Sorber Out",
+        "OKC: Cason Wallace Out - Surgery",
+        "MIL: Jaime Jaquez Jr. Out - Inflammation",
+        "MIL: Kyle Kuzma Out - Soreness",
+        "MIL: Myles Turner Out - Sprain"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910217",
+      "homeAbbr": "POR",
+      "awayAbbr": "BKN",
+      "homeTeam": "Portland Trail Blazers",
+      "awayTeam": "Brooklyn Nets",
+      "homeRec": {
+        "wins": 17,
+        "losses": 15,
+        "pct": 0.53125,
+        "summary": "17-15"
+      },
+      "awayRec": {
+        "wins": 12,
+        "losses": 20,
+        "pct": 0.375,
+        "summary": "12-20"
+      },
+      "startTime": "11:00 PM ET",
+      "pred": {
+        "h_prob": 0.6059701492537314,
+        "a_prob": 0.3940298507462686,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 108,
+        "a_proj": 104,
+        "total_line": 212.0,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 7,
+        "pick": "home",
+        "pick_team": "Portland Trail Blazers",
+        "my_prob": 0.6059701492537314,
+        "confidence": 61,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "POR: Robert Williams III Day-To-Day",
+        "POR: Donovan Clingan Day-To-Day",
+        "POR: Damian Lillard Out - Soreness",
+        "POR: Vit Krejci Out",
+        "POR: Shaedon Sharpe Out - Surgery",
+        "BKN: Nolan Traore Out - Strain"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910218",
+      "homeAbbr": "SAC",
+      "awayAbbr": "PHI",
+      "homeTeam": "Sacramento Kings",
+      "awayTeam": "Philadelphia 76ers",
+      "homeRec": {
+        "wins": 4,
+        "losses": 26,
+        "pct": 0.13333333333333333,
+        "summary": "4-26"
+      },
+      "awayRec": {
+        "wins": 21,
+        "losses": 11,
+        "pct": 0.65625,
+        "summary": "21-11"
+      },
+      "startTime": "11:00 PM ET",
+      "pred": {
+        "h_prob": 0.21410750737128598,
+        "a_prob": 0.7858924926287141,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 99,
+        "a_proj": 113,
+        "total_line": 212.0,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 8,
+        "pick": "away",
+        "pick_team": "Philadelphia 76ers",
+        "my_prob": 0.7858924926287141,
+        "confidence": 79,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "SAC: Leaky Black Day-To-Day - Soreness",
+        "SAC: Keegan Murray Out",
+        "SAC: Ben Simmons Out - Surgery",
+        "PHI: LeBron James Day-To-Day",
+        "PHI: Ariel Hukporti Out - Surgery"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910219",
+      "homeAbbr": "LAL",
+      "awayAbbr": "HOU",
+      "homeTeam": "Los Angeles Lakers",
+      "awayTeam": "Houston Rockets",
+      "homeRec": {
+        "wins": 24,
+        "losses": 8,
+        "pct": 0.75,
+        "summary": "24-8"
+      },
+      "awayRec": {
+        "wins": 22,
+        "losses": 9,
+        "pct": 0.7096774193548387,
+        "summary": "22-9"
+      },
+      "startTime": "11:30 PM ET",
+      "pred": {
+        "h_prob": 0.5284948855333659,
+        "a_prob": 0.4715051144666341,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 107,
+        "a_proj": 105,
+        "total_line": 212.0,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 9,
+        "pick": "home",
+        "pick_team": "Los Angeles Lakers",
+        "my_prob": 0.5284948855333659,
+        "confidence": 53,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "LAL: Cameron Carr Day-To-Day - Bruise",
+        "LAL: Luka Doncic Day-To-Day - Bruise"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    }
+  ]
+}
