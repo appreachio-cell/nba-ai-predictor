@@ -1,0 +1,371 @@
+{
+  "date": "2026-12-30",
+  "graded": false,
+  "games": [
+    {
+      "espn_id": "401910220",
+      "homeAbbr": "DET",
+      "awayAbbr": "NO",
+      "homeTeam": "Detroit Pistons",
+      "awayTeam": "New Orleans Pelicans",
+      "homeRec": {
+        "wins": 19,
+        "losses": 13,
+        "pct": 0.59375,
+        "summary": "19-13"
+      },
+      "awayRec": {
+        "wins": 8,
+        "losses": 26,
+        "pct": 0.23529411764705882,
+        "summary": "8-26"
+      },
+      "startTime": "8:00 PM ET",
+      "pred": {
+        "h_prob": 0.7309382763233326,
+        "a_prob": 0.26906172367666736,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 114,
+        "a_proj": 102,
+        "total_line": 216.5,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 1,
+        "pick": "home",
+        "pick_team": "Detroit Pistons",
+        "my_prob": 0.7309382763233326,
+        "confidence": 73,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "DET: Ugonna Onyenso Day-To-Day",
+        "DET: Tolu Smith Day-To-Day - Sprain",
+        "DET: John Collins Out - Sprain",
+        "DET: Taurean Prince Out - Surgery",
+        "DET: Cade Cunningham Out",
+        "NO: Michael Porter Jr. Out",
+        "NO: Saddiq Bey Out"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910221",
+      "homeAbbr": "TOR",
+      "awayAbbr": "WSH",
+      "homeTeam": "Toronto Raptors",
+      "awayTeam": "Washington Wizards",
+      "homeRec": {
+        "wins": 13,
+        "losses": 19,
+        "pct": 0.40625,
+        "summary": "13-19"
+      },
+      "awayRec": {
+        "wins": 12,
+        "losses": 21,
+        "pct": 0.36363636363636365,
+        "summary": "12-21"
+      },
+      "startTime": "8:30 PM ET",
+      "pred": {
+        "h_prob": 0.554006968641115,
+        "a_prob": 0.445993031358885,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 110,
+        "a_proj": 108,
+        "total_line": 218.5,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 2,
+        "pick": "home",
+        "pick_team": "Toronto Raptors",
+        "my_prob": 0.554006968641115,
+        "confidence": 55,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "TOR: Immanuel Quickley Out",
+        "TOR: Scottie Barnes Out",
+        "TOR: Trayce Jackson-Davis Out - Sprain",
+        "TOR: Kawhi Leonard Out - Surgery",
+        "WSH: Draymond Green Out",
+        "WSH: Will Riley Out",
+        "WSH: Kyshawn George Out - Soreness",
+        "WSH: Felix Okpara Day-To-Day",
+        "WSH: Kristaps Porzingis Out"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910222",
+      "homeAbbr": "CHI",
+      "awayAbbr": "BOS",
+      "homeTeam": "Chicago Bulls",
+      "awayTeam": "Boston Celtics",
+      "homeRec": {
+        "wins": 13,
+        "losses": 19,
+        "pct": 0.40625,
+        "summary": "13-19"
+      },
+      "awayRec": {
+        "wins": 24,
+        "losses": 8,
+        "pct": 0.75,
+        "summary": "24-8"
+      },
+      "startTime": "9:00 PM ET",
+      "pred": {
+        "h_prob": 0.375886524822695,
+        "a_prob": 0.624113475177305,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 110,
+        "a_proj": 116,
+        "total_line": 225.5,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 3,
+        "pick": "away",
+        "pick_team": "Boston Celtics",
+        "my_prob": 0.624113475177305,
+        "confidence": 62,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "CHI: Jalen Smith Out - Strain",
+        "BOS: Devin Carter Out - Sprain"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910223",
+      "homeAbbr": "PHX",
+      "awayAbbr": "PHI",
+      "homeTeam": "Phoenix Suns",
+      "awayTeam": "Philadelphia 76ers",
+      "homeRec": {
+        "wins": 16,
+        "losses": 16,
+        "pct": 0.5,
+        "summary": "16-16"
+      },
+      "awayRec": {
+        "wins": 22,
+        "losses": 11,
+        "pct": 0.6666666666666666,
+        "summary": "22-11"
+      },
+      "startTime": "10:00 PM ET",
+      "pred": {
+        "h_prob": 0.45,
+        "a_prob": 0.55,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 110,
+        "a_proj": 112,
+        "total_line": 221.5,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 4,
+        "pick": "away",
+        "pick_team": "Philadelphia 76ers",
+        "my_prob": 0.55,
+        "confidence": 55,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "PHX: Dillon Brooks Out - Strain",
+        "PHX: Koa Peat Out",
+        "PHX: Mark Williams Out - Surgery",
+        "PHI: Joel Embiid Out",
+        "PHI: LeBron James Out",
+        "PHI: Ariel Hukporti Out - Surgery"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910224",
+      "homeAbbr": "UTAH",
+      "awayAbbr": "NY",
+      "homeTeam": "Utah Jazz",
+      "awayTeam": "New York Knicks",
+      "homeRec": {
+        "wins": 9,
+        "losses": 24,
+        "pct": 0.2727272727272727,
+        "summary": "9-24"
+      },
+      "awayRec": {
+        "wins": 16,
+        "losses": 16,
+        "pct": 0.5,
+        "summary": "16-16"
+      },
+      "startTime": "10:00 PM ET",
+      "pred": {
+        "h_prob": 0.38888888888888884,
+        "a_prob": 0.6111111111111112,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 110,
+        "a_proj": 114,
+        "total_line": 224.5,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 5,
+        "pick": "away",
+        "pick_team": "New York Knicks",
+        "my_prob": 0.6111111111111112,
+        "confidence": 61,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "UTAH: Jaxson Hayes Day-To-Day",
+        "UTAH: Jusuf Nurkic Out",
+        "UTAH: Josh Green Out - Sprain",
+        "UTAH: Darryn Peterson Out - Strain",
+        "NY: Mohamed Diawara Out - Strain",
+        "NY: Miles McBride Out",
+        "NY: Tyler Nickel Day-To-Day"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    },
+    {
+      "espn_id": "401910225",
+      "homeAbbr": "GS",
+      "awayAbbr": "HOU",
+      "homeTeam": "Golden State Warriors",
+      "awayTeam": "Houston Rockets",
+      "homeRec": {
+        "wins": 16,
+        "losses": 17,
+        "pct": 0.48484848484848486,
+        "summary": "16-17"
+      },
+      "awayRec": {
+        "wins": 22,
+        "losses": 10,
+        "pct": 0.6875,
+        "summary": "22-10"
+      },
+      "startTime": "11:00 PM ET",
+      "pred": {
+        "h_prob": 0.4354587869362364,
+        "a_prob": 0.5645412130637636,
+        "h_odds": null,
+        "a_odds": null,
+        "h_ev": null,
+        "a_ev": null,
+        "h_proj": 108,
+        "a_proj": 112,
+        "total_line": 219.5,
+        "over_odds": null,
+        "under_odds": null,
+        "prob_source": "records"
+      },
+      "ai": {
+        "game": 6,
+        "pick": "away",
+        "pick_team": "Houston Rockets",
+        "my_prob": 0.5645412130637636,
+        "confidence": 56,
+        "reasoning": "Model pick (OpenRouter unavailable).",
+        "edge_found": false,
+        "total_lean": null,
+        "total_confidence": null,
+        "total_reason": "",
+        "prop_picks": []
+      },
+      "props": [],
+      "injuries": [
+        "GS: Gary Payton II Day-To-Day",
+        "GS: Will Richard Day-To-Day",
+        "GS: De'Anthony Melton Out - Soreness",
+        "GS: Stephen Curry Out - Bruise",
+        "GS: Anthony Davis Out",
+        "HOU: Tari Eason Day-To-Day",
+        "HOU: Fred VanVleet Out",
+        "HOU: Alperen Sengun Day-To-Day",
+        "HOU: Kevin Durant Out",
+        "HOU: Julian Phillips Day-To-Day - Strain"
+      ],
+      "prop_picks": [],
+      "result": null,
+      "result_score": null,
+      "tot_result": null
+    }
+  ]
+}
