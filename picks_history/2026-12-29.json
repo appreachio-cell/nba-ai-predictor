@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401910211",
@@ -60,8 +60,8 @@
         "CHI: Jalen Smith Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "CHI 111\u2013112 ATL",
       "tot_result": null
     },
     {
@@ -123,8 +123,8 @@
         "ORL: Noah Penda Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "ORL 79\u2013102 CHA",
       "tot_result": null
     },
     {
@@ -187,8 +187,8 @@
         "LAC: Jordan Miller Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "LAC 118\u2013120 IND",
       "tot_result": null
     },
     {
@@ -246,8 +246,8 @@
         "DAL: Jett Howard Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "MIA 99\u2013115 DAL",
       "tot_result": null
     },
     {
@@ -310,8 +310,8 @@
         "SA: De'Aaron Fox Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "SA 123\u2013104 MEM",
       "tot_result": null
     },
     {
@@ -373,8 +373,8 @@
         "MIL: Myles Turner Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "MIL 104\u2013116 OKC",
       "tot_result": null
     },
     {
@@ -431,8 +431,8 @@
         "BKN: Nolan Traore Out - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "BKN 118\u2013132 POR",
       "tot_result": null
     },
     {
@@ -492,8 +492,8 @@
         "PHI: Ariel Hukporti Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "PHI 128\u201385 SAC",
       "tot_result": null
     },
     {
@@ -549,8 +549,8 @@
         "HOU: Tari Eason Day-To-Day"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "HOU 113\u2013131 LAL",
       "tot_result": null
     }
   ]
