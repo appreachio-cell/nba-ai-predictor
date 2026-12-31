@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "graded": false,
+  "graded": true,
   "games": [
     {
       "espn_id": "401910220",
@@ -59,8 +59,8 @@
         "NO: Saddiq Bey Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "NO 97\u2013115 DET",
       "tot_result": null
     },
     {
@@ -122,8 +122,8 @@
         "WSH: Kristaps Porzingis Out"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "WSH 100\u2013113 TOR",
       "tot_result": null
     },
     {
@@ -178,8 +178,8 @@
         "BOS: Devin Carter Out - Sprain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "BOS 115\u2013100 CHI",
       "tot_result": null
     },
     {
@@ -238,8 +238,8 @@
         "PHI: Ariel Hukporti Out - Surgery"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "PHI 117\u2013123 PHX",
       "tot_result": null
     },
     {
@@ -299,8 +299,8 @@
         "NY: Tyler Nickel Day-To-Day"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "W",
+      "result_score": "NY 115\u2013111 UTAH",
       "tot_result": null
     },
     {
@@ -363,8 +363,8 @@
         "HOU: Julian Phillips Day-To-Day - Strain"
       ],
       "prop_picks": [],
-      "result": null,
-      "result_score": null,
+      "result": "L",
+      "result_score": "HOU 105\u2013106 GS",
       "tot_result": null
     }
   ]
